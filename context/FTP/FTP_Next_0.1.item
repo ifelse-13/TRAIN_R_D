@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_FXzjEKPOEe2AKosNqwMujw" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_FXzjEaPOEe2AKosNqwMujw" comment="" name="User" prompt="User?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="u2045546994"/>
+    <contextParameter xmi:id="_FXzjEqPOEe2AKosNqwMujw" comment="" name="Server" prompt="Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="home339583552.1and1-data.host"/>
+    <contextParameter xmi:id="_FXzjE6POEe2AKosNqwMujw" comment="" name="Port" prompt="Port?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="22"/>
+    <contextParameter xmi:id="_FXzjFKPOEe2AKosNqwMujw" comment="" name="Password" prompt="Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:76YT+34uuM9RyBk3pwAgLF/BqCE0o+E+9Quqhx7dUJuYvBo2g+mPUijWZYdhsocG"/>
+    <contextParameter xmi:id="_FXzjFaPOEe2AKosNqwMujw" comment="" name="PathNote" prompt="PathNote?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/eval-formation/public/export/chaud"/>
+    <contextParameter xmi:id="_FXzjFqPOEe2AKosNqwMujw" comment="" name="PathListeFormation" prompt="PathListeFormation?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/eval-formation/public/export/CSVFile"/>
+    <contextParameter xmi:id="_FXzjF6POEe2AKosNqwMujw" comment="" name="PathNoteFroid" prompt="PathNoteFroid?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/eval-formation/public/export/froid"/>
+    <contextParameter xmi:id="_GHjMUL5ZEe2Rju8XxKkO1w" comment="" name="PathRadarNote" prompt="PathRadarNote?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/next-decision-joomla4/radars/fichiers"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_FXzjGKPOEe2AKosNqwMujw" confirmationNeeded="false" name="PROD">
+    <contextParameter xmi:id="_FXzjGaPOEe2AKosNqwMujw" comment="" name="User" prompt="User?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="acc104012508"/>
+    <contextParameter xmi:id="_FXzjGqPOEe2AKosNqwMujw" comment="" name="Server" prompt="Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="home339583552.1and1-data.host"/>
+    <contextParameter xmi:id="_FXzjG6POEe2AKosNqwMujw" comment="" name="Port" prompt="Port?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="22"/>
+    <contextParameter xmi:id="_FXzjHKPOEe2AKosNqwMujw" comment="" name="Password" prompt="Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:f4xuN1cS8uu67Ra4AMEd8TmkiWviRP5gAjJk7ok/QztIrUZWBvJi9oXeBoOwchfiXyEe5w=="/>
+    <contextParameter xmi:id="_FXzjHaPOEe2AKosNqwMujw" comment="" name="PathNote" prompt="PathNote?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/eval-formation/public/export/chaud"/>
+    <contextParameter xmi:id="_FXzjHqPOEe2AKosNqwMujw" comment="" name="PathListeFormation" prompt="PathListeFormation?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/eval-formation/public/export/CSVFile"/>
+    <contextParameter xmi:id="_FXzjH6POEe2AKosNqwMujw" comment="" name="PathNoteFroid" prompt="PathNoteFroid?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/eval-formation/public/export/froid"/>
+    <contextParameter xmi:id="_GHjMUb5ZEe2Rju8XxKkO1w" comment="" name="PathRadarNote" prompt="PathRadarNote?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/next-decision-joomla4/radars/fichiers"/>
+  </talendfile:ContextType>
+</xmi:XMI>

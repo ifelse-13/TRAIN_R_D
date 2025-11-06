@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_FXgBEKPOEe2AKosNqwMujw" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_FXgBEaPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Login" prompt="MYSQL_ODS_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="etl"/>
+    <contextParameter xmi:id="_FXgBEqPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Password" prompt="MYSQL_ODS_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:r8cFBmzBTll53AkHz/qTEpaTh/RspdM7ra1tbjV8rOqOJjCvzFqPgG8T"/>
+    <contextParameter xmi:id="_FXgBE6POEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Server" prompt="MYSQL_ODS_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="apps-interne-2"/>
+    <contextParameter xmi:id="_FXgBFKPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Database" prompt="MYSQL_ODS_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ods_dev"/>
+    <contextParameter xmi:id="_FXgBFaPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_AdditionalParams" prompt="MYSQL_ODS_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="serverTimezone=GMT"/>
+    <contextParameter xmi:id="_FXgBFqPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Port" prompt="MYSQL_ODS_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3308"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_FXgBF6POEe2AKosNqwMujw" confirmationNeeded="false" name="PROD">
+    <contextParameter xmi:id="_FXgBGKPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Login" prompt="MYSQL_ODS_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="etl"/>
+    <contextParameter xmi:id="_FXgBGaPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Password" prompt="MYSQL_ODS_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:uwB7Q1MlVYlIWD/Z1p4WqWwdBYqars/TeGX+XtrMfjUsJ1Gy8Vt0JMZP"/>
+    <contextParameter xmi:id="_FXgBGqPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Server" prompt="MYSQL_ODS_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="apps-interne-2"/>
+    <contextParameter xmi:id="_FXgBG6POEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Database" prompt="MYSQL_ODS_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ods"/>
+    <contextParameter xmi:id="_FXgBHKPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_AdditionalParams" prompt="MYSQL_ODS_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="serverTimezone=GMT"/>
+    <contextParameter xmi:id="_FXgBHaPOEe2AKosNqwMujw" comment="" name="MYSQL_ODS_Port" prompt="MYSQL_ODS_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3308"/>
+  </talendfile:ContextType>
+</xmi:XMI>

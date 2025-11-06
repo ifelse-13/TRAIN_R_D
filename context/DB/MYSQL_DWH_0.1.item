@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_FTRBUKPOEe2AKosNqwMujw" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_FTRBUaPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Login" prompt="MYSQL_DWH_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="etl"/>
+    <contextParameter xmi:id="_FTRBUqPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Password" prompt="MYSQL_DWH_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:qpp6+8Z5kEKkPm6WwNL9tlxWrtpQJcAcSGs9eh9JfBZwdQGdD5ya0SQw"/>
+    <contextParameter xmi:id="_FTRBU6POEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Server" prompt="MYSQL_DWH_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="apps-interne-2"/>
+    <contextParameter xmi:id="_FTRBVKPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Database" prompt="MYSQL_DWH_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="datawarehouse_dev"/>
+    <contextParameter xmi:id="_FTRBVaPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_AdditionalParams" prompt="MYSQL_DWH_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="serverTimezone=GMT"/>
+    <contextParameter xmi:id="_FTRBVqPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Port" prompt="MYSQL_DWH_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3308"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_FTRBV6POEe2AKosNqwMujw" confirmationNeeded="false" name="PROD">
+    <contextParameter xmi:id="_FTRBWKPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Login" prompt="MYSQL_DWH_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="etl"/>
+    <contextParameter xmi:id="_FTRBWaPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Password" prompt="MYSQL_DWH_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:I5A25UGkq8sSG5ks1kVo2/jlz6Ca+xujCWXPmMuogbv/GZYJIbpH42Zq"/>
+    <contextParameter xmi:id="_FTRBWqPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Server" prompt="MYSQL_DWH_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="apps-interne-2"/>
+    <contextParameter xmi:id="_FTRBW6POEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Database" prompt="MYSQL_DWH_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="datawarehouse"/>
+    <contextParameter xmi:id="_FTRBXKPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_AdditionalParams" prompt="MYSQL_DWH_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="serverTimezone=GMT"/>
+    <contextParameter xmi:id="_FTRBXaPOEe2AKosNqwMujw" comment="" name="MYSQL_DWH_Port" prompt="MYSQL_DWH_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3308"/>
+  </talendfile:ContextType>
+</xmi:XMI>

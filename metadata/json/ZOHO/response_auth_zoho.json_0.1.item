@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendJSON="http://www.talend.org/json" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendJSON:JSONFileConnection xmi:id="_VEPSsKwPEeu1D_nycv_qMA" name="response_auth_zoho.json" dataPackage="_VEPStqwPEeu1D_nycv_qMA" JSONFilePath="D:/90_Développement/format/json/response_auth_zoho.json" Encoding="UTF-8" readbyMode="JSONPATH">
+    <schema xmi:id="_VEPSsawPEeu1D_nycv_qMA" LimitBoucle="50" AbsoluteXPathQuery="$" flag="ROOT">
+      <schemaTargets xmi:id="_VEPSsqwPEeu1D_nycv_qMA" RelativeXPathQuery="access_token" TagName="access_token"/>
+      <schemaTargets xmi:id="_VEPSs6wPEeu1D_nycv_qMA" RelativeXPathQuery="api_domain" TagName="api_domain"/>
+      <schemaTargets xmi:id="_VEPStKwPEeu1D_nycv_qMA" RelativeXPathQuery="token_type" TagName="token_type"/>
+      <schemaTargets xmi:id="_VEPStawPEeu1D_nycv_qMA" RelativeXPathQuery="expires_in" TagName="expires_in"/>
+    </schema>
+  </TalendJSON:JSONFileConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_VEPStqwPEeu1D_nycv_qMA" name="default" dataManager="_VEPSsKwPEeu1D_nycv_qMA">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_VEPSt6wPEeu1D_nycv_qMA" id="_NkPsAKwPEeu1D_nycv_qMA" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VEPSuKwPEeu1D_nycv_qMA" label="access_token" length="70" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VEPSuawPEeu1D_nycv_qMA" label="api_domain" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VEPSuqwPEeu1D_nycv_qMA" label="token_type" length="6" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_VEPSu6wPEeu1D_nycv_qMA" label="expires_in" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

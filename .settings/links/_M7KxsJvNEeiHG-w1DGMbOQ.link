@@ -1,0 +1,24 @@
+{
+  "itemId" : "_M7KxsJvNEeiHG-w1DGMbOQ",
+  "contextList" : [ {
+    "contextName" : "Prod",
+    "repoId" : "_5zLEgJx5Eei3wK0xObs5bg",
+    "parameterList" : [ {
+      "id" : "_2qzE8cUIEe6CrrZ7G2yrAA",
+      "name" : "ROOT_image_uri"
+    }, {
+      "id" : "_imRhM6o-Eeqcfqkzu0CxdQ",
+      "name" : "ROOT_Main_Directory"
+    } ]
+  }, {
+    "contextName" : "Dev",
+    "repoId" : "_5zLEgJx5Eei3wK0xObs5bg",
+    "parameterList" : [ {
+      "id" : "_2qzE8MUIEe6CrrZ7G2yrAA",
+      "name" : "ROOT_image_uri"
+    }, {
+      "id" : "_imRhMao-Eeqcfqkzu0CxdQ",
+      "name" : "ROOT_Main_Directory"
+    } ]
+  } ]
+}

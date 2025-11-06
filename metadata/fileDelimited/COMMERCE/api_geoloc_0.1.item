@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_tsOaoDh7Ee-30s7fb_nmuQ" name="api_geoloc" dataPackage="_tsOaoTh7Ee-30s7fb_nmuQ" Server="Localhost 127.0.0.1" FilePath="D:/00_Production/Fichiers/tmp/api_geoloc_cp" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_tsOaoTh7Ee-30s7fb_nmuQ" name="default" dataManager="_tsOaoDh7Ee-30s7fb_nmuQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_tsOaojh7Ee-30s7fb_nmuQ" id="_ov5gADh6Ee-30s7fb_nmuQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOaozh7Ee-30s7fb_nmuQ" label="nom" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOapDh7Ee-30s7fb_nmuQ" label="postcode" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOapTh7Ee-30s7fb_nmuQ" label="city" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOapjh7Ee-30s7fb_nmuQ" label="latitude" length="15" precision="8" talendType="id_Double" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOapzh7Ee-30s7fb_nmuQ" label="longitude" length="15" precision="8" talendType="id_Double" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOaqDh7Ee-30s7fb_nmuQ" label="result_score" length="20" precision="19" talendType="id_Double" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOaqTh7Ee-30s7fb_nmuQ" label="result_postcode" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOaqjh7Ee-30s7fb_nmuQ" label="result_city" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_tsOaqzh7Ee-30s7fb_nmuQ" label="result_context" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

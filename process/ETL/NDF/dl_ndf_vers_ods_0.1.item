@@ -1,0 +1,881 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="DEV" jobType="Standard">
+  <context confirmationNeeded="false" name="Default">
+    <contextParameter comment="" name="file_in_client_id" prompt="file_in_client_id?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/client_id.json" internalId="_rWXPgOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="file_in_google_drive" prompt="file_in_google_drive?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/list_files_drive.json" internalId="_rWXPgeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_archives_root" prompt="folder_archives_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/archives/" internalId="_rWXPguXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_in_root" prompt="folder_in_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/in/" internalId="_rWXPg-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_out_log_sequenceur" prompt="folder_out_log_sequenceur?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Logs/Sequenceur_moodle_log.csv" internalId="_rWXPhOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_out_root" prompt="folder_out_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/out/" internalId="_rWXPheXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="script_python" prompt="script_python?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Scripts/Python/" internalId="_rWXPhuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_AdditionalParams" prompt="MYSQL_ODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_rWXPh-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Database" prompt="MYSQL_ODS_Database?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="ods" internalId="_rWXPiOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Login" prompt="MYSQL_ODS_Login?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_rWXPieXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Password" prompt="MYSQL_ODS_Password?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:fDSXL6OMRI+lppmkn4A3FrIQcocnTuDxVP0cPbxMiBo8vaP7RZpAovpE" internalId="_rWXPiuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Port" prompt="MYSQL_ODS_Port?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_rWXPi-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Server" prompt="MYSQL_ODS_Server?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_rWXPjOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_accessToken" prompt="SERVICE_OPCON_accessToken?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXPjeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_applicationName" prompt="SERVICE_OPCON_applicationName?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="nd-opcon" internalId="_rWXPjuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientId" prompt="SERVICE_OPCON_clientId?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXPj-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecret" prompt="SERVICE_OPCON_clientSecret?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_rWXPkOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecretFile" prompt="SERVICE_OPCON_clientSecretFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXPkeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_datastorePath" prompt="SERVICE_OPCON_datastorePath?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="C:/Users/Administrateur/.credentials/talend-googledrive" internalId="_rWXPkuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyHost" prompt="SERVICE_OPCON_proxyHost?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="127.0.0.1" internalId="_rWXPk-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyPort" prompt="SERVICE_OPCON_proxyPort?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="8087" internalId="_rWXPlOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_readTimeout" prompt="SERVICE_OPCON_readTimeout?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="30" internalId="_rWXPleXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_serviceAccountFile" prompt="SERVICE_OPCON_serviceAccountFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="D:/00_Production/Scripts/Auth/nd-opcon-6912598d160b.json" internalId="_rWXPluXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslAlgorithm" prompt="SERVICE_OPCON_sslAlgorithm?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="SSL" internalId="_rWXPl-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStore" prompt="SERVICE_OPCON_sslTrustStore?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXPmOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStorePassword" prompt="SERVICE_OPCON_sslTrustStorePassword?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_rWXPmeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_application" prompt="log_application?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="Talend" internalId="_rWXPmuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_body" prompt="log_body?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_rWXPm-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_detail" prompt="log_detail?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXPnOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_filename_formation" prompt="log_filename_formation?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXPneXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_hostname" prompt="log_hostname?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="WIN2K19-BI-1" internalId="_rWXPnuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_id" prompt="log_id?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_Integer" value="0" internalId="_rWXPn-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_message" prompt="log_message?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXPoOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_projet" prompt="log_projet?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="BI_INTERNE" internalId="_rWXPoeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_statut" prompt="log_statut?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="RUN" internalId="_rWXPouXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_type_trt" prompt="log_type_trt?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_rWXPo-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_url" prompt="log_url?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="https://emw1-cai.dm-em.informaticacloud.com/active-bpel/public/rt/2nOnnf46huUbmh13AVduCM/CentralLogs" internalId="_rWXPpOXGEe6VQ57ZWitQsQ"/>
+  </context>
+  <context confirmationNeeded="false" name="PROD">
+    <contextParameter comment="" name="file_in_client_id" prompt="file_in_client_id?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/client_id.json" internalId="_rWXPpeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="file_in_google_drive" prompt="file_in_google_drive?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/list_files_drive.json" internalId="_rWXPpuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_archives_root" prompt="folder_archives_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/archives/" internalId="_rWXPp-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_in_root" prompt="folder_in_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/" internalId="_rWXPqOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_out_log_sequenceur" prompt="folder_out_log_sequenceur?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Logs/Sequenceur_moodle_log.csv" internalId="_rWXPqeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_out_root" prompt="folder_out_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/out/" internalId="_rWXPquXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="script_python" prompt="script_python?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Scripts/Python/" internalId="_rWXPq-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_AdditionalParams" prompt="MYSQL_ODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_rWXPrOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Database" prompt="MYSQL_ODS_Database?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="ods" internalId="_rWXPreXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Login" prompt="MYSQL_ODS_Login?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_rWXPruXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Password" prompt="MYSQL_ODS_Password?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:OygP7KuUQH+LK7/C/nmtxYc65B9N7ctl6MUPRjZC9MJwOy0JtU791k0o" internalId="_rWXPr-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Port" prompt="MYSQL_ODS_Port?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_rWXPsOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Server" prompt="MYSQL_ODS_Server?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_rWXPseXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_accessToken" prompt="SERVICE_OPCON_accessToken?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXPsuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_applicationName" prompt="SERVICE_OPCON_applicationName?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="nd-opcon" internalId="_rWXPs-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientId" prompt="SERVICE_OPCON_clientId?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXPtOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecret" prompt="SERVICE_OPCON_clientSecret?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_rWXPteXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecretFile" prompt="SERVICE_OPCON_clientSecretFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXPtuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_datastorePath" prompt="SERVICE_OPCON_datastorePath?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="C:/Users/OPCON/.credentials/talend-googledrive" internalId="_rWXPt-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyHost" prompt="SERVICE_OPCON_proxyHost?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="127.0.0.1" internalId="_rWXPuOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyPort" prompt="SERVICE_OPCON_proxyPort?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="8087" internalId="_rWXPueXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_readTimeout" prompt="SERVICE_OPCON_readTimeout?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="30" internalId="_rWXPuuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_serviceAccountFile" prompt="SERVICE_OPCON_serviceAccountFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="D:/00_Production/Scripts/Auth/nd-opcon-6912598d160b.json" internalId="_rWXPu-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslAlgorithm" prompt="SERVICE_OPCON_sslAlgorithm?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="SSL" internalId="_rWXPvOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStore" prompt="SERVICE_OPCON_sslTrustStore?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXPveXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStorePassword" prompt="SERVICE_OPCON_sslTrustStorePassword?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_rWXPvuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_application" prompt="log_application?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="Talend" internalId="_rWXPv-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_body" prompt="log_body?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_rWXPwOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_detail" prompt="log_detail?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXPweXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_filename_formation" prompt="log_filename_formation?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXPwuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_hostname" prompt="log_hostname?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="WIN2K19-BI-1" internalId="_rWXPw-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_id" prompt="log_id?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_Integer" value="0" internalId="_rWXPxOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_message" prompt="log_message?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXPxeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_projet" prompt="log_projet?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="BI_INTERNE" internalId="_rWXPxuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_statut" prompt="log_statut?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="RUN" internalId="_rWXPx-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_type_trt" prompt="log_type_trt?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_rWXPyOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_url" prompt="log_url?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="https://emw1-cai.dm-em.informaticacloud.com/active-bpel/public/rt/2nOnnf46huUbmh13AVduCM/CentralLogs" internalId="_rWXPyeXGEe6VQ57ZWitQsQ"/>
+  </context>
+  <context confirmationNeeded="false" name="DEV">
+    <contextParameter comment="" name="file_in_client_id" prompt="file_in_client_id?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/client_id.json" internalId="_rWXPyuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="file_in_google_drive" prompt="file_in_google_drive?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/list_files_drive.json" internalId="_rWXPy-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_archives_root" prompt="folder_archives_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/archives/" internalId="_rWXPzOXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_in_root" prompt="folder_in_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/in/" internalId="_rWXPzeXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_out_log_sequenceur" prompt="folder_out_log_sequenceur?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Logs/Sequenceur_moodle_log.csv" internalId="_rWXPzuXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="folder_out_root" prompt="folder_out_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/out/" internalId="_rWXPz-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="script_python" prompt="script_python?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Scripts/Python/" internalId="_rWXP0OXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_AdditionalParams" prompt="MYSQL_ODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_rWXP0eXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Database" prompt="MYSQL_ODS_Database?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="ods_dev" internalId="_rWXP0uXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Login" prompt="MYSQL_ODS_Login?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_rWXP0-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Password" prompt="MYSQL_ODS_Password?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:BiJ6rTR1D+XpB24VkagCQ25dqqF4J1HzNHuy6feCfyT0J8eolHYEBw2n" internalId="_rWXP1OXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Port" prompt="MYSQL_ODS_Port?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_rWXP1eXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Server" prompt="MYSQL_ODS_Server?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_rWXP1uXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_accessToken" prompt="SERVICE_OPCON_accessToken?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXP1-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_applicationName" prompt="SERVICE_OPCON_applicationName?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="nd-opcon" internalId="_rWXP2OXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientId" prompt="SERVICE_OPCON_clientId?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXP2eXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecret" prompt="SERVICE_OPCON_clientSecret?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_rWXP2uXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecretFile" prompt="SERVICE_OPCON_clientSecretFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXP2-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_datastorePath" prompt="SERVICE_OPCON_datastorePath?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="C:/Users/Administrateur/.credentials/talend-googledrive" internalId="_rWXP3OXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyHost" prompt="SERVICE_OPCON_proxyHost?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="127.0.0.1" internalId="_rWXP3eXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyPort" prompt="SERVICE_OPCON_proxyPort?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="8087" internalId="_rWXP3uXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_readTimeout" prompt="SERVICE_OPCON_readTimeout?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="30" internalId="_rWXP3-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_serviceAccountFile" prompt="SERVICE_OPCON_serviceAccountFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="D:/00_Production/Scripts/Auth/nd-opcon-6912598d160b.json" internalId="_rWXP4OXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslAlgorithm" prompt="SERVICE_OPCON_sslAlgorithm?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="SSL" internalId="_rWXP4eXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStore" prompt="SERVICE_OPCON_sslTrustStore?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_rWXP4uXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStorePassword" prompt="SERVICE_OPCON_sslTrustStorePassword?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_rWXP4-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_application" prompt="log_application?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="Talend" internalId="_rWXP5OXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_body" prompt="log_body?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_rWXP5eXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_detail" prompt="log_detail?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXP5uXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_filename_formation" prompt="log_filename_formation?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXP5-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_hostname" prompt="log_hostname?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="WIN2K19-BI-1" internalId="_rWXP6OXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_id" prompt="log_id?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_Integer" value="0" internalId="_rWXP6eXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_message" prompt="log_message?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_rWXP6uXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_projet" prompt="log_projet?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="BI_INTERNE" internalId="_rWXP6-XGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_statut" prompt="log_statut?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="RUN" internalId="_rWXP7OXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_type_trt" prompt="log_type_trt?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_rWXP7eXGEe6VQ57ZWitQsQ"/>
+    <contextParameter comment="" name="log_url" prompt="log_url?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="https://emw1-cai.dm-em.informaticacloud.com/active-bpel/public/rt/2nOnnf46huUbmh13AVduCM/CentralLogs" internalId="_rWXP7uXGEe6VQ57ZWitQsQ"/>
+  </context>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="288" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:D2MDdpyJkHmzlUt64eBR5ijcoQvUOObXVzuMKsPQ" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;D:/90_Développement/workspace_bi_20230203/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="tJDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:EHAYaWtQifUi8mEQoF36dew5qyN5a4sa1mApeirt" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_a6gW0IPHEeqE6qPVdZxMBw" name="DataOperation"/>
+    <routinesParameter id="_a7P9sIPHEeqE6qPVdZxMBw" name="Mathematical"/>
+    <routinesParameter id="_a7P9uoPHEeqE6qPVdZxMBw" name="Numeric"/>
+    <routinesParameter id="_a7ZusIPHEeqE6qPVdZxMBw" name="Relational"/>
+    <routinesParameter id="_a7ZuuoPHEeqE6qPVdZxMBw" name="StringHandling"/>
+    <routinesParameter id="_a7jfsIPHEeqE6qPVdZxMBw" name="TalendDataGenerator"/>
+    <routinesParameter id="_a7jfuoPHEeqE6qPVdZxMBw" name="TalendDate"/>
+    <routinesParameter id="_a7jfxIPHEeqE6qPVdZxMBw" name="TalendString"/>
+    <routinesParameter id="_a7spqYPHEeqE6qPVdZxMBw" name="TalendStringUtil"/>
+    <routinesParameter id="_YrfLgB9MEeufz5hdgex_uQ" name="Utils"/>
+  </parameters>
+  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="64" posY="-224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="192" posY="-224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="context.log_detail = &quot;ETL/PLANNING/dl_agenda_spreadsheet&quot;;&#xA;&#xA;context.log_type_trt = &quot;ETL&quot;;"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="LABEL" value="nomDuJob"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJava_1"/>
+  </node>
+  <node componentName="tPostjob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="64" posY="-96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPostjob_1" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="-1" offsetLabelY="4" posX="192" posY="672">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="context.log_message = &quot;nb lignes: &quot;+((Integer)globalMap.get(&quot;tDBOutput_1_NB_LINE&quot;));&#xA;context.log_statut = &quot;DONE&quot;;"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="LABEL" value="message_ok"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJava_2"/>
+  </node>
+  <node componentName="tLogCatcher" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="192" posY="-96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogCatcher_1" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_JAVA_EXCEPTION" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_TDIE" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_TWARN" value="true"/>
+    <elementParameter field="CHECK" name="CATCH_TACTIONFAILURE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tLogCatcher_1">
+      <column key="false" length="0" name="moment" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="0" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
+      <column key="false" length="20" name="pid" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column key="false" length="20" name="root_pid" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column key="false" length="20" name="father_pid" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column key="false" length="50" name="project" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column key="false" length="255" name="job" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column key="false" length="50" name="context" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="3" name="priority" nullable="true" precision="0" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column key="false" length="255" name="type" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column key="false" length="255" name="origin" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="message" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="3" name="code" nullable="true" precision="0" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tJavaRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="320" posY="-96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJavaRow_3" show="false"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="context.log_message = si_erreur.origin + &quot; &quot; +si_erreur.message;"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJavaRow_3"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="448" posY="-224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_1" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="job_logs_ws"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="BI_INTERNE:_OQjjsGq5EeuqDt7JsXSjlQ"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_1">
+      <column comment="" key="false" length="-1" name="log_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tJavaRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="576" posY="-224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJavaRow_1" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="// code sample:&#xA;//&#xA;// multiply by 2 the row identifier&#xA;// output_row.id = input_row.id * 2;&#xA;//&#xA;// lowercase the name&#xA;// output_row.name = input_row.name.toLowerCase();&#xA;context.log_id = row2.log_id;&#xA;&#xA;"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJavaRow_1"/>
+  </node>
+  <node componentName="tMysqlOutput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="1152" posY="672">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBOutput_1" show="false"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_XfSvsIUxEeqE6qPVdZxMBw" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_8"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="context.MYSQL_ODS_Server"/>
+    <elementParameter field="TEXT" name="PORT" value="context.MYSQL_ODS_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.MYSQL_ODS_Database"/>
+    <elementParameter field="TEXT" name="USER" value="context.MYSQL_ODS_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:2PY6V6IrVnrLL1DwqzdC0NPAfPKXX8w73KomgpJyIkipoQyZu5fU/+NxM0Mpchj9JuSooa88"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;drive_planning&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="DROP_IF_EXISTS_AND_CREATE"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="INSERT"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.MYSQL_ODS_AdditionalParams"/>
+    <elementParameter field="CHECK" name="EXTENDINSERT" value="true"/>
+    <elementParameter field="LABEL" name="NOTE" value="(Not compatible with reject links)"/>
+    <elementParameter field="TEXT" name="NB_ROWS_PER_INSERT" value="100"/>
+    <elementParameter field="CHECK" name="USE_BATCH_SIZE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="BATCH_SIZE" value="10000" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" value="10000"/>
+    <elementParameter field="TABLE" name="ADD_COLS"/>
+    <elementParameter field="CHECK" name="USE_FIELD_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="FIELD_OPTIONS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="rowNumber"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="ID_PLANNING"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="nom_ressource"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="date_courte"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="planning"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="date_trt"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="USE_HINT_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="HINT_OPTIONS" show="false"/>
+    <elementParameter field="CHECK" name="ENABLE_DEBUG_MODE" value="false"/>
+    <elementParameter field="CHECK" name="ON_DUPLICATE_KEY_UPDATE" value="false"/>
+    <elementParameter field="TABLE" name="DUPLICATED_KEYS" show="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NULL_WHERE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="MYSQL_ODS"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBOutput_1">
+      <column comment="" defaultValue="" key="false" length="-1" name="rowNumber" nullable="false" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ID_PLANNING" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="75" name="nom_ressource" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="75" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="date_courte" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="5" usefulColumn="true"/>
+      <column comment="" key="false" length="200" name="planning" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="150" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="date_trt" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="REJECT" name="REJECT">
+      <column comment="" defaultValue="" key="false" length="-1" name="rowNumber" nullable="false" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="ID_PLANNING" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="75" name="nom_ressource" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="75" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="date_courte" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="5" usefulColumn="true"/>
+      <column comment="" key="false" length="200" name="planning" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="150" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="date_trt" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" precision="0" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" precision="0" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tFileInputExcel" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="96" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFileInputExcel_1" show="false"/>
+    <elementParameter field="CHECK" name="VERSION_2007" value="true"/>
+    <elementParameter field="FILE" name="FILENAME" value="context.folder_in_root + &quot;/NDF/drive_suivi_ndf.xlsx&quot;"/>
+    <elementParameter field="PASSWORD" name="PASSWORD" value="enc:system.encryption.key.v1:drNEtqo2ZQlJ0A8eSFRKDn/3SV5GSbxlVGamH1qk"/>
+    <elementParameter field="CHECK" name="ALL_SHEETS" value="false"/>
+    <elementParameter field="TABLE" name="SHEETLIST">
+      <elementValue elementRef="SHEETNAME" value="&quot;202[0-9]{3}&quot;"/>
+      <elementValue elementRef="USE_REGEX" value="true"/>
+    </elementParameter>
+    <elementParameter field="TEXT" name="HEADER" value="5"/>
+    <elementParameter field="TEXT" name="FOOTER" value="0"/>
+    <elementParameter field="TEXT" name="LIMIT" value=""/>
+    <elementParameter field="CHECK" name="AFFECT_EACH_SHEET" value="true"/>
+    <elementParameter field="TEXT" name="FIRST_COLUMN" value="1"/>
+    <elementParameter field="TEXT" name="LAST_COLUMN" value=""/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+    <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY" show="false"/>
+    <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_5lCvYG64Ee-OO6zqo_w4qQ - metadata" show="false"/>
+    <elementParameter field="TECHNICAL" name="SCHEMA_REJECT:SCHEMA_TYPE" value="REPOSITORY" show="false"/>
+    <elementParameter field="TECHNICAL" name="SCHEMA_REJECT:REPOSITORY_SCHEMA_TYPE" value="_5lCvYG64Ee-OO6zqo_w4qQ - metadata" show="false"/>
+    <elementParameter field="CHECK" name="ADVANCED_SEPARATOR" value="false"/>
+    <elementParameter field="TEXT" name="THOUSANDS_SEPARATOR" value="','" show="false"/>
+    <elementParameter field="TEXT" name="DECIMAL_SEPARATOR" value="'.'" show="false"/>
+    <elementParameter field="CHECK" name="TRIMALL" value="false"/>
+    <elementParameter field="TABLE" name="TRIMSELECT">
+      <elementValue elementRef="SCHEMA_COLUMN" value="Nb"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Matricule"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Nom"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Prenom"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="NDF"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Erreurs"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Non_traitees"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Memo"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Kilometres_Bilan_carbone"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Kilometres_bilan_carbone_vehicule_fonction_societe"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Frais_Commentaires"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Memo_Commentaires"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Erreurs_Commentaires"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Validation_retard"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="CONVERTDATETOSTRING" value="false"/>
+    <elementParameter field="TABLE" name="DATESELECT" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="Nb"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Matricule"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Nom"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Prenom"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="NDF"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Erreurs"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Non_traitees"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Memo"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Kilometres_Bilan_carbone"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Kilometres_bilan_carbone_vehicule_fonction_societe"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Frais_Commentaires"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Memo_Commentaires"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Erreurs_Commentaires"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Validation_retard"/>
+      <elementValue elementRef="CONVERTDATE" value="false"/>
+      <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;"/>
+    </elementParameter>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;UTF-8&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="UTF-8"/>
+    <elementParameter field="CHECK" name="READ_REAL_VALUE" value="false" show="false"/>
+    <elementParameter field="CHECK" name="STOPREAD_ON_EMPTYROW" value="false"/>
+    <elementParameter field="CHECK" name="NOVALIDATE_ON_CELL" value="false" show="false"/>
+    <elementParameter field="CHECK" name="SUPPRESS_WARN" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="GENERATION_MODE" value="USER_MODE"/>
+    <elementParameter field="CHECK" name="INCLUDE_PHONETICRUNS" value="true" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Suivi_NDF"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" label="metadata" name="tFileInputExcel_1">
+      <column comment="" key="false" length="1" name="Nb" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="Profils_Matricule" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Nom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Prenom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="NDF" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Erreurs" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Non_traitees" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Memo" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Kilometres_Bilan_carbone" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Kilometres_bilan_carbone_vehicule_fonction_societe" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Frais_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Memo_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="42" name="Erreurs_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Validation_retard" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="REJECT" label="metadata" name="REJECT">
+      <column comment="" key="false" length="1" name="Nb" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="Profils_Matricule" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Nom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Prenom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="NDF" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Erreurs" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Non_traitees" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Memo" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Kilometres_Bilan_carbone" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Kilometres_bilan_carbone_vehicule_fonction_societe" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Frais_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Memo_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="42" name="Erreurs_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Validation_retard" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="288" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_1" show="false"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_62SxUG63Ee-OO6zqo_w4qQ-tMap_1-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
+    <elementParameter field="TEXT" name="JACCARD" value="0" show="false"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="out1">
+      <column comment="" key="false" length="6" name="AnneeMois" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="6" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Nb" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="Profils_Matricule" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Nom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Prenom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="NDF" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Erreurs" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Non_traitees" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Memo" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Kilometres_Bilan_carbone" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Kilometres_bilan_carbone_vehicule_fonction_societe" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Frais_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Memo_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Erreurs_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Validation_retard" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="date_trt" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties/>
+      <varTables sizeState="INTERMEDIATE" name="Var" minimized="true"/>
+      <outputTables sizeState="INTERMEDIATE" name="out1" expressionFilter="!Relational.ISNULL(row1.Nb )" activateExpressionFilter="true">
+        <mapperTableEntries name="AnneeMois" expression="((String)globalMap.get(&quot;tFileInputExcel_1_CURRENT_SHEET&quot;))" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Nb" expression="Relational.ISNULL(row1.Nb ) ? 1 :  row1.Nb " type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Profils_Matricule" expression="row1.Profils_Matricule" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Profils_Nom" expression="row1.Profils_Nom" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Profils_Prenom" expression="row1.Profils_Prenom" type="id_String" nullable="true"/>
+        <mapperTableEntries name="NDF" expression="Relational.ISNULL(row1.NDF ) ? 0 :  row1.NDF" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Erreurs" expression="Relational.ISNULL(row1.Erreurs ) ? 0 : row1.Erreurs " type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Non_traitees" expression="Relational.ISNULL(row1.Non_traitees ) ? 0 : row1.Non_traitees " type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Memo" expression="Relational.ISNULL(row1.Memo) ? 0 : row1.Memo" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Kilometres_Bilan_carbone" expression="row1.Kilometres_Bilan_carbone " type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Kilometres_bilan_carbone_vehicule_fonction_societe" expression="row1.Kilometres_bilan_carbone_vehicule_fonction_societe " type="id_String" nullable="true"/>
+        <mapperTableEntries name="Frais_Commentaires" expression="StringHandling.LEFT( row1.Frais_Commentaires , 500) " type="id_String" nullable="true"/>
+        <mapperTableEntries name="Memo_Commentaires" expression="StringHandling.LEFT( row1.Memo_Commentaires  , 500)" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Erreurs_Commentaires" expression="StringHandling.LEFT( row1.Erreurs_Commentaires  , 500)" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Validation_retard" expression="Relational.ISNULL(row1.Validation_retard ) ? 0 :  row1.Validation_retard " type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="date_trt" expression="Utils.getDateTraitement()" type="id_Date" nullable="true"/>
+      </outputTables>
+      <inputTables sizeState="INTERMEDIATE" name="row1" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+        <mapperTableEntries name="Nb" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Profils_Matricule" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Profils_Nom" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Profils_Prenom" type="id_String" nullable="true"/>
+        <mapperTableEntries name="NDF" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Erreurs" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Non_traitees" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Memo" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Kilometres_Bilan_carbone" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="Kilometres_bilan_carbone_vehicule_fonction_societe" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Frais_Commentaires" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Memo_Commentaires" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Erreurs_Commentaires" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Validation_retard" type="id_Integer" nullable="true"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tMysqlOutput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="480" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBOutput_2" show="false"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_XfSvsIUxEeqE6qPVdZxMBw" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_8"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="context.MYSQL_ODS_Server"/>
+    <elementParameter field="TEXT" name="PORT" value="context.MYSQL_ODS_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.MYSQL_ODS_Database"/>
+    <elementParameter field="TEXT" name="USER" value="context.MYSQL_ODS_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:qwG6ck9GaEqskv+E1L5vIYqz8Zx/76Fc2VO/UGccK8RLbPWSq7uC8Nd6CsGkxUL1/n3QgCQ9"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;drive_suivi_ndf&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="DROP_IF_EXISTS_AND_CREATE"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="INSERT"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.MYSQL_ODS_AdditionalParams"/>
+    <elementParameter field="CHECK" name="EXTENDINSERT" value="true"/>
+    <elementParameter field="LABEL" name="NOTE" value="(Not compatible with reject links)"/>
+    <elementParameter field="TEXT" name="NB_ROWS_PER_INSERT" value="100"/>
+    <elementParameter field="CHECK" name="USE_BATCH_SIZE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="BATCH_SIZE" value="10000" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" value="10000"/>
+    <elementParameter field="TABLE" name="ADD_COLS"/>
+    <elementParameter field="CHECK" name="USE_FIELD_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="FIELD_OPTIONS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="AnneeMois"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Nb"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Matricule"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Nom"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Profils_Prenom"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="NDF"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Erreurs"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Non_traitees"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Memo"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Kilometres_Bilan_carbone"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Kilometres_bilan_carbone_vehicule_fonction_societe"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Frais_Commentaires"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Memo_Commentaires"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Erreurs_Commentaires"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Validation_retard"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="date_trt"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="USE_HINT_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="HINT_OPTIONS" show="false"/>
+    <elementParameter field="CHECK" name="ENABLE_DEBUG_MODE" value="false"/>
+    <elementParameter field="CHECK" name="ON_DUPLICATE_KEY_UPDATE" value="false"/>
+    <elementParameter field="TABLE" name="DUPLICATED_KEYS" show="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NULL_WHERE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="MYSQL_ODS"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBOutput_2">
+      <column comment="" key="false" length="6" name="AnneeMois" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="6" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Nb" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="Profils_Matricule" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Nom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Prenom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="NDF" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Erreurs" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Non_traitees" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Memo" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Kilometres_Bilan_carbone" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Kilometres_bilan_carbone_vehicule_fonction_societe" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Frais_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Memo_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Erreurs_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Validation_retard" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="date_trt" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="REJECT" name="REJECT">
+      <column comment="" key="false" length="6" name="AnneeMois" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="6" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Nb" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="10" name="Profils_Matricule" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Nom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Profils_Prenom" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="NDF" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Erreurs" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Non_traitees" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Memo" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Kilometres_Bilan_carbone" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="50" name="Kilometres_bilan_carbone_vehicule_fonction_societe" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Frais_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Memo_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="500" name="Erreurs_Commentaires" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="1" name="Validation_retard" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" type="id_Integer" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="date_trt" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" precision="0" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" precision="0" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPrejob_1" offsetLabelX="0" offsetLabelY="0" source="tPrejob_1" target="tJava_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk1" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tJava_1" offsetLabelX="0" offsetLabelY="0" source="tJava_1" target="tRunJob_1">
+    <elementParameter field="CHECK" name="ACTIVATE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk4" show="false"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPostjob_1" offsetLabelX="0" offsetLabelY="0" source="tPostjob_1" target="tLogCatcher_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk2" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="si_erreur" lineStyle="0" metaname="tLogCatcher_1" offsetLabelX="0" offsetLabelY="0" source="tLogCatcher_1" target="tJavaRow_3">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="si_erreur" show="false"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tJavaRow_3" offsetLabelX="0" offsetLabelY="0" source="tJavaRow_3" target="tRunJob_1">
+    <elementParameter field="CHECK" name="ACTIVATE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk3" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row2" lineStyle="0" metaname="tRunJob_1" offsetLabelX="0" offsetLabelY="0" source="tRunJob_1" target="tJavaRow_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="CHECK" name="ACTIVATE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row2" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tFileInputExcel_1" offsetLabelX="0" offsetLabelY="0" source="tFileInputExcel_1" target="tMap_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="out1" lineStyle="0" metaname="out1" offsetLabelX="0" offsetLabelY="0" source="tMap_1" target="tDBOutput_2">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="Frais_Commentaires"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Memo_Commentaires"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Profils_Matricule"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Erreurs_Commentaires"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Profils_Nom"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="out1" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="CHECK" name="COLLAPSED" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
+    <elementParameter field="TEXT" name="SUBJOB_TITLE" value="nom du job"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="255;0;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPostjob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogCatcher_1" show="false"/>
+    <elementParameter field="TEXT" name="SUBJOB_TITLE" value="Récupération message erreur"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBOutput_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFileInputExcel_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

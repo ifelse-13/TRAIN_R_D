@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendJSON="http://www.talend.org/json" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendJSON:JSONFileConnection xmi:id="_ZTSUMGzSEe2oHsHC_r5pSQ" name="zoho_deals" dataPackage="_ZTSUY2zSEe2oHsHC_r5pSQ" JSONFilePath="D:/00_Production/Fichiers/archives/Zoho/deals_1.json" Encoding="ISO-8859-1" readbyMode="JSONPATH">
+    <schema xmi:id="_ZTSUMWzSEe2oHsHC_r5pSQ" LimitBoucle="50" AbsoluteXPathQuery="$.data[*]">
+      <schemaTargets xmi:id="_ZTSUMmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Date_AO" TagName="Date_AO"/>
+      <schemaTargets xmi:id="_ZTSUM2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="NOM_TEC" TagName="NOM_TEC"/>
+      <schemaTargets xmi:id="_ZTSUNGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Owner.name" TagName="owner_name"/>
+      <schemaTargets xmi:id="_ZTSUNWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Owner.id" TagName="owner_id"/>
+      <schemaTargets xmi:id="_ZTSUNmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Owner.email" TagName="owner_email"/>
+      <schemaTargets xmi:id="_MJyQ4DL4Ee-30s7fb_nmuQ" RelativeXPathQuery="Montant_ACV" TagName="Montant_ACV"/>
+      <schemaTargets xmi:id="_ZTSUN2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Last_Activity_Time" TagName="Last_Activity_Time"/>
+      <schemaTargets xmi:id="_IpnVwDL4Ee-30s7fb_nmuQ" RelativeXPathQuery="Lead_d_clar_diteur" TagName="Lead_d_clar_diteur"/>
+      <schemaTargets xmi:id="_ZTSUOGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="CAMPAGNE" TagName="CAMPAGNE"/>
+      <schemaTargets xmi:id="_ZTSUOWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Deal_Name" TagName="Deal_Name"/>
+      <schemaTargets xmi:id="_ZTSUOmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Exchange_Rate" TagName="Exchange_Rate"/>
+      <schemaTargets xmi:id="_ZTSUO2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Responsable_de_la_vente.name" TagName="Responsable_de_la_vente_name"/>
+      <schemaTargets xmi:id="_ZTSUPGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Responsable_de_la_vente.id" TagName="Responsable_de_la_vente_id"/>
+      <schemaTargets xmi:id="_ZTSUPWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Currency" TagName="Currency"/>
+      <schemaTargets xmi:id="_ZTSUPmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Stage" TagName="Stage"/>
+      <schemaTargets xmi:id="_ZTSUP2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="id" TagName="id"/>
+      <schemaTargets xmi:id="_ZTSUQGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Created_Time" TagName="Created_Time"/>
+      <schemaTargets xmi:id="_ZTSUQWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Score" TagName="Score"/>
+      <schemaTargets xmi:id="_ZTSUQmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Created_By.name" TagName="Created_By_name"/>
+      <schemaTargets xmi:id="_ZTSUQ2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Created_By.id" TagName="Created_By_id"/>
+      <schemaTargets xmi:id="_ZTSURGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Created_By.email" TagName="Created_By_email"/>
+      <schemaTargets xmi:id="_ZTSURWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Nombre_de_jours_estim_s" TagName="Nombre_de_jours_estim_s"/>
+      <schemaTargets xmi:id="_Q_Pj8DL4Ee-30s7fb_nmuQ" RelativeXPathQuery="Nbr_ann_e_eng" TagName="Nbr_ann_e_eng"/>
+      <schemaTargets xmi:id="_ZTSUR2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Secteur_commercial" TagName="Secteur_commercial"/>
+      <schemaTargets xmi:id="_ZTSUSGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Description" TagName="Description"/>
+      <schemaTargets xmi:id="_ZTSUSWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Revue_comit" TagName="Revue_comit"/>
+      <schemaTargets xmi:id="_ZTSUSmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Closing_Date" TagName="Closing_Date"/>
+      <schemaTargets xmi:id="_ZTSUS2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Record_Image" TagName="Record_Image"/>
+      <schemaTargets xmi:id="_ZTSUTGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="EDITEURS" TagName="EDITEURS"/>
+      <schemaTargets xmi:id="_ZTSUTWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Modified_By.name" TagName="Modified_By_name"/>
+      <schemaTargets xmi:id="_ZTSUTmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Modified_By.id" TagName="Modified_By_id"/>
+      <schemaTargets xmi:id="_ZTSUT2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Modified_By.email" TagName="Modified_By_email"/>
+      <schemaTargets xmi:id="_ZTSUUGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Origine" TagName="Origine"/>
+      <schemaTargets xmi:id="_ZTSUUWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Lead_Conversion_Time" TagName="Lead_Conversion_Time"/>
+      <schemaTargets xmi:id="_ZTSUUmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Quasi_s_re" TagName="Quasi_s_re"/>
+      <schemaTargets xmi:id="_ZTSUU2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Expected_Revenue" TagName="Expected_Revenue"/>
+      <schemaTargets xmi:id="_ZTSUVGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Overall_Sales_Duration" TagName="Overall_Sales_Duration"/>
+      <schemaTargets xmi:id="_ZTSUVWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Account_Name.name" TagName="Account_Name_name"/>
+      <schemaTargets xmi:id="_ZTSUVmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Account_Name.id" TagName="Account_Name_id"/>
+      <schemaTargets xmi:id="_ZTSUV2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Date_de_Prochaine_Action" TagName="Date_de_Prochaine_Action"/>
+      <schemaTargets xmi:id="_ZTSUWGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="ORGA_RH_BIG_DATA_BI" TagName="ORGA_RH_BIG_DATA_BI"/>
+      <schemaTargets xmi:id="_ZTSUWWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Modified_Time" TagName="Modified_Time"/>
+      <schemaTargets xmi:id="_ZTSUWmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Amount" TagName="Amount"/>
+      <schemaTargets xmi:id="_ZTSUW2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Date_de_d_marrage_demand_e" TagName="Date_de_d_marrage_demand_e"/>
+      <schemaTargets xmi:id="_ZTSUXGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Probability" TagName="Probability"/>
+      <schemaTargets xmi:id="_ZTSUXWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="NB_jours_pr_pa_AO_est" TagName="NB_jours_pr_pa_AO_est"/>
+      <schemaTargets xmi:id="_ZTSUXmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="TECHNO_PRINCIPALE" TagName="TECHNO_PRINCIPALE"/>
+      <schemaTargets xmi:id="_ZTSUX2zSEe2oHsHC_r5pSQ" RelativeXPathQuery="Contact_Name.name" TagName="Contact_Name_name"/>
+      <schemaTargets xmi:id="_ZTSUYGzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Contact_Name.id" TagName="Contact_Name_id"/>
+      <schemaTargets xmi:id="_ZTSUYWzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Sales_Cycle_Duration" TagName="Sales_Cycle_Duration"/>
+      <schemaTargets xmi:id="_ZTSUYmzSEe2oHsHC_r5pSQ" RelativeXPathQuery="Type" TagName="Type"/>
+    </schema>
+  </TalendJSON:JSONFileConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_ZTSUY2zSEe2oHsHC_r5pSQ" name="default" dataManager="_ZTSUMGzSEe2oHsHC_r5pSQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_ZTSUZGzSEe2oHsHC_r5pSQ" id="_khJwQGzREe2oHsHC_r5pSQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUZWzSEe2oHsHC_r5pSQ" label="Date_AO" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUZmzSEe2oHsHC_r5pSQ" label="NOM_TEC" length="100" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUZ2zSEe2oHsHC_r5pSQ" label="owner_name" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUaGzSEe2oHsHC_r5pSQ" label="owner_id" length="19" talendType="id_Long" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUaWzSEe2oHsHC_r5pSQ" label="owner_email" length="34" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_57Oj0DL5Ee-30s7fb_nmuQ" label="Montant_ACV" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUamzSEe2oHsHC_r5pSQ" label="Last_Activity_Time" length="25" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_57Oj0TL5Ee-30s7fb_nmuQ" label="Lead_d_clar_diteur" length="5" talendType="id_Boolean" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUa2zSEe2oHsHC_r5pSQ" label="CAMPAGNE" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUbGzSEe2oHsHC_r5pSQ" label="Deal_Name" length="71" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUbWzSEe2oHsHC_r5pSQ" label="Exchange_Rate" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUbmzSEe2oHsHC_r5pSQ" label="Responsable_de_la_vente_name" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUb2zSEe2oHsHC_r5pSQ" label="Responsable_de_la_vente_id" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUcGzSEe2oHsHC_r5pSQ" label="Currency" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUcWzSEe2oHsHC_r5pSQ" label="Stage" length="59" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUcmzSEe2oHsHC_r5pSQ" label="id" length="19" talendType="id_Long" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUc2zSEe2oHsHC_r5pSQ" label="Created_Time" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUdGzSEe2oHsHC_r5pSQ" label="Score" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUdWzSEe2oHsHC_r5pSQ" label="Created_By_name" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUdmzSEe2oHsHC_r5pSQ" label="Created_By_id" length="19" talendType="id_Long" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUd2zSEe2oHsHC_r5pSQ" label="Created_By_email" length="34" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUeGzSEe2oHsHC_r5pSQ" label="Nombre_de_jours_estim_s" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_57Oj0jL5Ee-30s7fb_nmuQ" label="Nbr_ann_e_eng" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUemzSEe2oHsHC_r5pSQ" label="Secteur_commercial" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUe2zSEe2oHsHC_r5pSQ" label="Description" length="3324" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUfGzSEe2oHsHC_r5pSQ" label="Revue_comit" length="5" talendType="id_Boolean" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUfWzSEe2oHsHC_r5pSQ" label="Closing_Date" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUfmzSEe2oHsHC_r5pSQ" label="Record_Image" length="160" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUf2zSEe2oHsHC_r5pSQ" label="EDITEURS" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUgGzSEe2oHsHC_r5pSQ" label="Modified_By_name" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUgWzSEe2oHsHC_r5pSQ" label="Modified_By_id" length="19" talendType="id_Long" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUgmzSEe2oHsHC_r5pSQ" label="Modified_By_email" length="34" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUg2zSEe2oHsHC_r5pSQ" label="Origine" length="26" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUhGzSEe2oHsHC_r5pSQ" label="Lead_Conversion_Time" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUhWzSEe2oHsHC_r5pSQ" label="Quasi_s_re" length="5" talendType="id_Boolean" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUhmzSEe2oHsHC_r5pSQ" label="Expected_Revenue" length="15" precision="2" talendType="id_BigDecimal" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUh2zSEe2oHsHC_r5pSQ" label="Overall_Sales_Duration" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUiGzSEe2oHsHC_r5pSQ" label="Account_Name_name" length="81" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUiWzSEe2oHsHC_r5pSQ" label="Account_Name_id" length="19" talendType="id_Long" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUimzSEe2oHsHC_r5pSQ" label="Date_de_Prochaine_Action" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUi2zSEe2oHsHC_r5pSQ" label="ORGA_RH_BIG_DATA_BI" length="100" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUjGzSEe2oHsHC_r5pSQ" label="Modified_Time" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUjWzSEe2oHsHC_r5pSQ" label="Amount" length="15" precision="2" talendType="id_BigDecimal" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUjmzSEe2oHsHC_r5pSQ" label="Date_de_d_marrage_demand_e" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUj2zSEe2oHsHC_r5pSQ" label="Probability" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUkGzSEe2oHsHC_r5pSQ" label="NB_jours_pr_pa_AO_est" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUkWzSEe2oHsHC_r5pSQ" label="TECHNO_PRINCIPALE" length="29" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUkmzSEe2oHsHC_r5pSQ" label="Contact_Name_name" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUk2zSEe2oHsHC_r5pSQ" label="Contact_Name_id" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUlGzSEe2oHsHC_r5pSQ" label="Sales_Cycle_Duration" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZTSUlWzSEe2oHsHC_r5pSQ" label="Type" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

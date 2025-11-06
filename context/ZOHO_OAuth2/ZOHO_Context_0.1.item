@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_Fa7vkKPOEe2AKosNqwMujw" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_Fa7vkaPOEe2AKosNqwMujw" comment="" name="zoho_client_id" prompt="zoho_client_id?" promptNeeded="false" type="id_String" value="DRLY1TND95DTTUDW6U5UEN6ZUHJMZA"/>
+    <contextParameter xmi:id="_Fa7vkqPOEe2AKosNqwMujw" comment="" name="zoho_client_secret" prompt="zoho_client_secret?" promptNeeded="false" type="id_String" value="67083ece349151bf7ac89c86525a6bad2f4c63eb5c"/>
+    <contextParameter xmi:id="_Fa7vk6POEe2AKosNqwMujw" comment="" name="zoho_refresh_token_url" prompt="zoho_refresh_token_url?" promptNeeded="false" type="id_String" value="https://accounts.zoho.com/oauth/v2/token?client_id=1000.DRLY1TND95DTTUDW6U5UEN6ZUHJMZA&amp;client_secret=67083ece349151bf7ac89c86525a6bad2f4c63eb5c&amp;scope=ZohoCRM.modules.ALL&amp;refresh_token=1000.d25a3affcf02d0b054a4cd3be6a3a58e.0225422aefc127fd32f9e4e2e8e47be6&amp;grant_type=refresh_token"/>
+    <contextParameter xmi:id="_Fa7vlKPOEe2AKosNqwMujw" comment="" name="zoho_endpoint_data" prompt="zoho_endpoint_data?" promptNeeded="false" type="id_String" value="https://www.zohoapis.com/crm/v2"/>
+    <contextParameter xmi:id="_Fa7vlaPOEe2AKosNqwMujw" comment="" name="zoho_auth_token" prompt="zoho_auth_token?" promptNeeded="false" type="id_String" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_Fa7vlqPOEe2AKosNqwMujw" confirmationNeeded="false" name="PROD">
+    <contextParameter xmi:id="_Fa7vl6POEe2AKosNqwMujw" comment="" name="zoho_client_id" prompt="zoho_client_id?" promptNeeded="false" type="id_String" value="DRLY1TND95DTTUDW6U5UEN6ZUHJMZA"/>
+    <contextParameter xmi:id="_Fa7vmKPOEe2AKosNqwMujw" comment="" name="zoho_client_secret" prompt="zoho_client_secret?" promptNeeded="false" type="id_String" value="67083ece349151bf7ac89c86525a6bad2f4c63eb5c"/>
+    <contextParameter xmi:id="_Fa7vmaPOEe2AKosNqwMujw" comment="" name="zoho_refresh_token_url" prompt="zoho_refresh_token_url?" promptNeeded="false" type="id_String" value="https://accounts.zoho.com/oauth/v2/token?client_id=1000.DRLY1TND95DTTUDW6U5UEN6ZUHJMZA&amp;client_secret=67083ece349151bf7ac89c86525a6bad2f4c63eb5c&amp;scope=ZohoCRM.modules.ALL&amp;refresh_token=1000.d25a3affcf02d0b054a4cd3be6a3a58e.0225422aefc127fd32f9e4e2e8e47be6&amp;grant_type=refresh_token"/>
+    <contextParameter xmi:id="_Fa7vmqPOEe2AKosNqwMujw" comment="" name="zoho_endpoint_data" prompt="zoho_endpoint_data?" promptNeeded="false" type="id_String" value="https://www.zohoapis.com/crm/v2"/>
+    <contextParameter xmi:id="_Fa7vm6POEe2AKosNqwMujw" comment="" name="zoho_auth_token" prompt="zoho_auth_token?" promptNeeded="false" type="id_String" value=""/>
+  </talendfile:ContextType>
+</xmi:XMI>

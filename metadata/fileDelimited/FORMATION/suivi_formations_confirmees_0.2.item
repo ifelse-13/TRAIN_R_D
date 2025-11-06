@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_nnqGEdCyEe6VPuw_xtxW_A" name="suivi_formations_confirmees" dataPackage="_nnqGEtCyEe6VPuw_xtxW_A" Server="Localhost 127.0.0.1" FilePath="D:/00_Production/Fichiers/in/Formation/Suivi_formations_confirmees.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="3" FirstLineCaption="true" EscapeType="CSV" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_nnqGEtCyEe6VPuw_xtxW_A" name="default" dataManager="_nnqGEdCyEe6VPuw_xtxW_A">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_nnqGE9CyEe6VPuw_xtxW_A" id="_7RiFINCxEe6VPuw_xtxW_A" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmYHsEEe-hZZWJispWHQ" label="Commentaires" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmYXsEEe-hZZWJispWHQ" label="Reference_session" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmYnsEEe-hZZWJispWHQ" label="Client" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmY3sEEe-hZZWJispWHQ" label="Etat_dossier" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmZHsEEe-hZZWJispWHQ" label="Nb_jours" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmZXsEEe-hZZWJispWHQ" label="Mois_date_fin" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmZnsEEe-hZZWJispWHQ" label="Annee" length="6" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmZ3sEEe-hZZWJispWHQ" label="Date_debut" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmaHsEEe-hZZWJispWHQ" label="Date_fin" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmaXsEEe-hZZWJispWHQ" label="Date_GO_ou_Bon_de_commande" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmansEEe-hZZWJispWHQ" label="Date_Fin_Formulaire_Eval" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fma3sEEe-hZZWJispWHQ" label="ORG_CLI" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmbHsEEe-hZZWJispWHQ" label="Intervenant" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmbXsEEe-hZZWJispWHQ" label="Formation" length="75" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmbnsEEe-hZZWJispWHQ" label="Competence" length="75" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmb3sEEe-hZZWJispWHQ" label="Lieu" length="75" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmcHsEEe-hZZWJispWHQ" label="TJM" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmcXsEEe-hZZWJispWHQ" label="Cout" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmcnsEEe-hZZWJispWHQ" label="Nom2" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmc3sEEe-hZZWJispWHQ" label="Nombre_stagiaires" length="16" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmdHsEEe-hZZWJispWHQ" label="Audit" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmdXsEEe-hZZWJispWHQ" label="Convention_de_formation__Devis" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmdnsEEe-hZZWJispWHQ" label="Lieu2" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmd3sEEe-hZZWJispWHQ" label="adaptabilite_du_Plan_de_cours" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmeHsEEe-hZZWJispWHQ" label="Questionnaire_pre_formation" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmeXsEEe-hZZWJispWHQ" label="Convocation" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmensEEe-hZZWJispWHQ" label="Creation_Feuille_de_presence__Edusign" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fme3sEEe-hZZWJispWHQ" label="Evaluation_en_ligne" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmfHsEEe-hZZWJispWHQ" label="Attestation_Certificat_de_fin_de_stage" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmfXsEEe-hZZWJispWHQ" label="Support_de_cours" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmfnsEEe-hZZWJispWHQ" label="Pre_requis_techniques" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmf3sEEe-hZZWJispWHQ" label="Plan_de_formation" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmgHsEEe-hZZWJispWHQ" label="Bilan_formateur" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmgXsEEe-hZZWJispWHQ" label="Transport" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmgnsEEe-hZZWJispWHQ" label="Hotel" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmg3sEEe-hZZWJispWHQ" label="Ordre_de_mission" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j3fmhHsEEe-hZZWJispWHQ" label="Sauvegarde_feuilles_d_evaluation__dossier_client" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

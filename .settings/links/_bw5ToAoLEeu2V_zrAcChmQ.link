@@ -1,0 +1,238 @@
+{
+  "itemId" : "_bw5ToAoLEeu2V_zrAcChmQ",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_gWe9YIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FTRBVaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_AdditionalParams"
+    }, {
+      "id" : "_FTRBVKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Database"
+    }, {
+      "id" : "_FTRBUaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Login"
+    }, {
+      "id" : "_FTRBUqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Password"
+    }, {
+      "id" : "_FTRBVqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Port"
+    }, {
+      "id" : "_FTRBU6POEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Server"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_QZKlEIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FXgBHKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_AdditionalParams"
+    }, {
+      "id" : "_FXgBG6POEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Database"
+    }, {
+      "id" : "_FXgBGKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Login"
+    }, {
+      "id" : "_FXgBGaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Password"
+    }, {
+      "id" : "_FXgBHaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Port"
+    }, {
+      "id" : "_FXgBGqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Server"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_Og5gMIYUEeqYV9PeZza7fQ",
+    "parameterList" : [ {
+      "id" : "_FYQPAqPOEe2AKosNqwMujw",
+      "name" : "log_application"
+    }, {
+      "id" : "_FYQPCqPOEe2AKosNqwMujw",
+      "name" : "log_body"
+    }, {
+      "id" : "_FYQPBqPOEe2AKosNqwMujw",
+      "name" : "log_detail"
+    }, {
+      "id" : "_FYQPBaPOEe2AKosNqwMujw",
+      "name" : "log_hostname"
+    }, {
+      "id" : "_FYQPBKPOEe2AKosNqwMujw",
+      "name" : "log_id"
+    }, {
+      "id" : "_FYQPB6POEe2AKosNqwMujw",
+      "name" : "log_message"
+    }, {
+      "id" : "_FYQPA6POEe2AKosNqwMujw",
+      "name" : "log_projet"
+    }, {
+      "id" : "_FYQPCaPOEe2AKosNqwMujw",
+      "name" : "log_statut"
+    }, {
+      "id" : "_FYQPCKPOEe2AKosNqwMujw",
+      "name" : "log_type_trt"
+    }, {
+      "id" : "_FYQPAaPOEe2AKosNqwMujw",
+      "name" : "log_url"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_gWe9YIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FTRBXKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_AdditionalParams"
+    }, {
+      "id" : "_FTRBW6POEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Database"
+    }, {
+      "id" : "_FTRBWKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Login"
+    }, {
+      "id" : "_FTRBWaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Password"
+    }, {
+      "id" : "_FTRBXaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Port"
+    }, {
+      "id" : "_FTRBWqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Server"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_QZKlEIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FXgBHKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_AdditionalParams"
+    }, {
+      "id" : "_FXgBG6POEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Database"
+    }, {
+      "id" : "_FXgBGKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Login"
+    }, {
+      "id" : "_FXgBGaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Password"
+    }, {
+      "id" : "_FXgBHaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Port"
+    }, {
+      "id" : "_FXgBGqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Server"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_Og5gMIYUEeqYV9PeZza7fQ",
+    "parameterList" : [ {
+      "id" : "_FYQPDqPOEe2AKosNqwMujw",
+      "name" : "log_application"
+    }, {
+      "id" : "_FYQPFqPOEe2AKosNqwMujw",
+      "name" : "log_body"
+    }, {
+      "id" : "_FYQPEqPOEe2AKosNqwMujw",
+      "name" : "log_detail"
+    }, {
+      "id" : "_FYQPEaPOEe2AKosNqwMujw",
+      "name" : "log_hostname"
+    }, {
+      "id" : "_FYQPEKPOEe2AKosNqwMujw",
+      "name" : "log_id"
+    }, {
+      "id" : "_FYQPE6POEe2AKosNqwMujw",
+      "name" : "log_message"
+    }, {
+      "id" : "_FYQPD6POEe2AKosNqwMujw",
+      "name" : "log_projet"
+    }, {
+      "id" : "_FYQPFaPOEe2AKosNqwMujw",
+      "name" : "log_statut"
+    }, {
+      "id" : "_FYQPFKPOEe2AKosNqwMujw",
+      "name" : "log_type_trt"
+    }, {
+      "id" : "_FYQPDaPOEe2AKosNqwMujw",
+      "name" : "log_url"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_gWe9YIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FTRBVaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_AdditionalParams"
+    }, {
+      "id" : "_FTRBVKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Database"
+    }, {
+      "id" : "_FTRBUaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Login"
+    }, {
+      "id" : "_FTRBUqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Password"
+    }, {
+      "id" : "_FTRBVqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Port"
+    }, {
+      "id" : "_FTRBU6POEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Server"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_QZKlEIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FXgBFaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_AdditionalParams"
+    }, {
+      "id" : "_FXgBFKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Database"
+    }, {
+      "id" : "_FXgBEaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Login"
+    }, {
+      "id" : "_FXgBEqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Password"
+    }, {
+      "id" : "_FXgBFqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Port"
+    }, {
+      "id" : "_FXgBE6POEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Server"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_Og5gMIYUEeqYV9PeZza7fQ",
+    "parameterList" : [ {
+      "id" : "_FYQPAqPOEe2AKosNqwMujw",
+      "name" : "log_application"
+    }, {
+      "id" : "_FYQPCqPOEe2AKosNqwMujw",
+      "name" : "log_body"
+    }, {
+      "id" : "_FYQPBqPOEe2AKosNqwMujw",
+      "name" : "log_detail"
+    }, {
+      "id" : "_FYQPBaPOEe2AKosNqwMujw",
+      "name" : "log_hostname"
+    }, {
+      "id" : "_FYQPBKPOEe2AKosNqwMujw",
+      "name" : "log_id"
+    }, {
+      "id" : "_FYQPB6POEe2AKosNqwMujw",
+      "name" : "log_message"
+    }, {
+      "id" : "_FYQPA6POEe2AKosNqwMujw",
+      "name" : "log_projet"
+    }, {
+      "id" : "_FYQPCaPOEe2AKosNqwMujw",
+      "name" : "log_statut"
+    }, {
+      "id" : "_FYQPCKPOEe2AKosNqwMujw",
+      "name" : "log_type_trt"
+    }, {
+      "id" : "_FYQPAaPOEe2AKosNqwMujw",
+      "name" : "log_url"
+    } ]
+  } ]
+}

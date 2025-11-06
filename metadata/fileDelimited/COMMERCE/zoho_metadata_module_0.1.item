@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Y_MP0FZUEe-ygNblOqL4uQ" name="zoho_metadata_module" dataPackage="_Y_MP0VZUEe-ygNblOqL4uQ" Server="Localhost 127.0.0.1" FilePath="D:/00_Production/Fichiers/in/Zoho/zoho_data_metadata_modules_001.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_Y_MP0VZUEe-ygNblOqL4uQ" name="default" dataManager="_Y_MP0FZUEe-ygNblOqL4uQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_Y_MP0lZUEe-ygNblOqL4uQ" id="_OYCq8FZUEe-ygNblOqL4uQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP01ZUEe-ygNblOqL4uQ" label="Module_Id" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP1FZUEe-ygNblOqL4uQ" label="Nom" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP1VZUEe-ygNblOqL4uQ" label="Label" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP1lZUEe-ygNblOqL4uQ" label="Api_Name" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP11ZUEe-ygNblOqL4uQ" label="Singular_Label" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP2FZUEe-ygNblOqL4uQ" label="Module_Type" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP2VZUEe-ygNblOqL4uQ" label="Web_Link" length="50" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP2lZUEe-ygNblOqL4uQ" label="Parent_Module_Id" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP21ZUEe-ygNblOqL4uQ" label="Modifie_par_l_ID" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Y_MP3FZUEe-ygNblOqL4uQ" label="Heure_de_modification" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

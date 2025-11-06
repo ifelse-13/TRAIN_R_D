@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_imRhMKo-Eeqcfqkzu0CxdQ" confirmationNeeded="false" name="Dev">
+    <contextParameter xmi:id="_imRhMao-Eeqcfqkzu0CxdQ" comment="" name="ROOT_Main_Directory" prompt="ROOT_Main_Directory?" promptNeeded="false" repositoryContextId="built-in" type="id_Directory" value="G:/Drive partagés/Next - Trombinoscope/"/>
+    <contextParameter xmi:id="_2qzE8MUIEe6CrrZ7G2yrAA" comment="" name="ROOT_image_uri" prompt="ROOT_image_uri?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="https://images.next-decision.fr/"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_imRhMqo-Eeqcfqkzu0CxdQ" confirmationNeeded="false" name="Prod">
+    <contextParameter xmi:id="_imRhM6o-Eeqcfqkzu0CxdQ" comment="" name="ROOT_Main_Directory" prompt="ROOT_Main_Directory?" promptNeeded="false" repositoryContextId="built-in" type="id_Directory" value="../../"/>
+    <contextParameter xmi:id="_2qzE8cUIEe6CrrZ7G2yrAA" comment="" name="ROOT_image_uri" prompt="ROOT_image_uri?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="https://images.next-decision.fr/"/>
+  </talendfile:ContextType>
+</xmi:XMI>

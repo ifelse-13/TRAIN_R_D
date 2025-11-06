@@ -1,0 +1,136 @@
+{
+  "itemId" : "_WhJuYGwPEe2OrqT_0mB2oQ",
+  "contextList" : [ {
+    "contextName" : "PROD",
+    "repoId" : "_k3qikIMOEeqgBYBLXZT7kg",
+    "parameterList" : [ {
+      "id" : "_Fao0r6POEe2AKosNqwMujw",
+      "name" : "file_in_client_id"
+    }, {
+      "id" : "_Fao0rqPOEe2AKosNqwMujw",
+      "name" : "file_in_google_drive"
+    }, {
+      "id" : "_Fao0rKPOEe2AKosNqwMujw",
+      "name" : "folder_archives_root"
+    }, {
+      "id" : "_Fao0qaPOEe2AKosNqwMujw",
+      "name" : "folder_in_root"
+    }, {
+      "id" : "_Fao0raPOEe2AKosNqwMujw",
+      "name" : "folder_out_log_sequenceur"
+    }, {
+      "id" : "_Fao0q6POEe2AKosNqwMujw",
+      "name" : "folder_out_root"
+    }, {
+      "id" : "_Fao0qqPOEe2AKosNqwMujw",
+      "name" : "script_python"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_iCuDwI5KEeyYEocwmH73zg",
+    "parameterList" : [ {
+      "id" : "_Fa7vm6POEe2AKosNqwMujw",
+      "name" : "zoho_auth_token"
+    }, {
+      "id" : "_Fa7vl6POEe2AKosNqwMujw",
+      "name" : "zoho_client_id"
+    }, {
+      "id" : "_Fa7vmKPOEe2AKosNqwMujw",
+      "name" : "zoho_client_secret"
+    }, {
+      "id" : "_Fa7vmqPOEe2AKosNqwMujw",
+      "name" : "zoho_endpoint_data"
+    }, {
+      "id" : "_Fa7vmaPOEe2AKosNqwMujw",
+      "name" : "zoho_refresh_token_url"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_QZKlEIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FXgBGqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Server"
+    }, {
+      "id" : "_FXgBGaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Password"
+    }, {
+      "id" : "_FXgBHKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_AdditionalParams"
+    }, {
+      "id" : "_FXgBGKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Login"
+    }, {
+      "id" : "_FXgBHaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Port"
+    }, {
+      "id" : "_FXgBG6POEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Database"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_k3qikIMOEeqgBYBLXZT7kg",
+    "parameterList" : [ {
+      "id" : "_Fao0p6POEe2AKosNqwMujw",
+      "name" : "file_in_client_id"
+    }, {
+      "id" : "_Fao0pqPOEe2AKosNqwMujw",
+      "name" : "file_in_google_drive"
+    }, {
+      "id" : "_Fao0pKPOEe2AKosNqwMujw",
+      "name" : "folder_archives_root"
+    }, {
+      "id" : "_Fao0oaPOEe2AKosNqwMujw",
+      "name" : "folder_in_root"
+    }, {
+      "id" : "_Fao0paPOEe2AKosNqwMujw",
+      "name" : "folder_out_log_sequenceur"
+    }, {
+      "id" : "_Fao0o6POEe2AKosNqwMujw",
+      "name" : "folder_out_root"
+    }, {
+      "id" : "_Fao0oqPOEe2AKosNqwMujw",
+      "name" : "script_python"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_iCuDwI5KEeyYEocwmH73zg",
+    "parameterList" : [ {
+      "id" : "_Fa7vlaPOEe2AKosNqwMujw",
+      "name" : "zoho_auth_token"
+    }, {
+      "id" : "_Fa7vkaPOEe2AKosNqwMujw",
+      "name" : "zoho_client_id"
+    }, {
+      "id" : "_Fa7vkqPOEe2AKosNqwMujw",
+      "name" : "zoho_client_secret"
+    }, {
+      "id" : "_Fa7vlKPOEe2AKosNqwMujw",
+      "name" : "zoho_endpoint_data"
+    }, {
+      "id" : "_Fa7vk6POEe2AKosNqwMujw",
+      "name" : "zoho_refresh_token_url"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_QZKlEIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FXgBE6POEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Server"
+    }, {
+      "id" : "_FXgBEqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Password"
+    }, {
+      "id" : "_FXgBFaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_AdditionalParams"
+    }, {
+      "id" : "_FXgBEaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Login"
+    }, {
+      "id" : "_FXgBFqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Port"
+    }, {
+      "id" : "_FXgBFKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Database"
+    } ]
+  } ]
+}

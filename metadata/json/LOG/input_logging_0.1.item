@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendJSON="http://www.talend.org/json" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendJSON:JSONFileConnection xmi:id="_awqJAIYREeqYV9PeZza7fQ" name="input_logging" dataPackage="_awqJC4YREeqYV9PeZza7fQ" JSONFilePath="D:/90_Développement/format/json/input_logging.json" Encoding="UTF-8" readbyMode="JSONPATH">
+    <schema xmi:id="_awqJAYYREeqYV9PeZza7fQ" LimitBoucle="50" AbsoluteXPathQuery="$">
+      <schemaTargets xmi:id="_awqJAoYREeqYV9PeZza7fQ" RelativeXPathQuery="in_date_debut" TagName="in_date_debut"/>
+      <schemaTargets xmi:id="_awqJA4YREeqYV9PeZza7fQ" RelativeXPathQuery="in_application" TagName="in_application"/>
+      <schemaTargets xmi:id="_awqJBIYREeqYV9PeZza7fQ" RelativeXPathQuery="in_date_fin" TagName="in_date_fin"/>
+      <schemaTargets xmi:id="_awqJBYYREeqYV9PeZza7fQ" RelativeXPathQuery="in_detail" TagName="in_detail"/>
+      <schemaTargets xmi:id="_awqJBoYREeqYV9PeZza7fQ" RelativeXPathQuery="in_projet" TagName="in_projet"/>
+      <schemaTargets xmi:id="_awqJB4YREeqYV9PeZza7fQ" RelativeXPathQuery="in_message" TagName="in_message"/>
+      <schemaTargets xmi:id="_awqJCIYREeqYV9PeZza7fQ" RelativeXPathQuery="in_type_trt" TagName="in_type_trt"/>
+      <schemaTargets xmi:id="_awqJCYYREeqYV9PeZza7fQ" RelativeXPathQuery="in_statut" TagName="in_statut"/>
+      <schemaTargets xmi:id="_awqJCoYREeqYV9PeZza7fQ" RelativeXPathQuery="in_id" TagName="in_id"/>
+      <schemaTargets xmi:id="_q_eGsIYhEeqYV9PeZza7fQ" RelativeXPathQuery="in_hostname" TagName="in_hostname"/>
+    </schema>
+  </TalendJSON:JSONFileConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_awqJC4YREeqYV9PeZza7fQ" name="default" dataManager="_awqJAIYREeqYV9PeZza7fQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_awqJDIYREeqYV9PeZza7fQ" id="_FcLewIYREeqYV9PeZza7fQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJDYYREeqYV9PeZza7fQ" label="in_date_debut" length="24" talendType="id_Date" pattern="&quot;yyyy-MM-dd'T'HH:mm:ss.SSS'Z'&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJDoYREeqYV9PeZza7fQ" label="in_application" length="6" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJD4YREeqYV9PeZza7fQ" label="in_date_fin" length="24" talendType="id_Date" pattern="&quot;yyyy-MM-dd'T'HH:mm:ss.SSS'Z'&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJEIYREeqYV9PeZza7fQ" label="in_detail" length="13" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJEYYREeqYV9PeZza7fQ" label="in_projet" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJEoYREeqYV9PeZza7fQ" label="in_message" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJE4YREeqYV9PeZza7fQ" label="in_type_trt" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJFIYREeqYV9PeZza7fQ" label="in_statut" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_awqJFYYREeqYV9PeZza7fQ" label="in_id" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_r7qpMIYhEeqYV9PeZza7fQ" label="in_hostname" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

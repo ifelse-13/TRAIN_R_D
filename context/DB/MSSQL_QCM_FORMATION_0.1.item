@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_FS8RMKPOEe2AKosNqwMujw" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_FS8RMaPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Server" prompt="MSSQL_QCM_FORMATION_Server?" promptNeeded="false" type="id_String" value="192.168.2.248"/>
+    <contextParameter xmi:id="_FS8RMqPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Port" prompt="MSSQL_QCM_FORMATION_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_FS8RM6POEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Database" prompt="MSSQL_QCM_FORMATION_Database?" promptNeeded="false" type="id_String" value="ndqcm"/>
+    <contextParameter xmi:id="_FS8RNKPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Password" prompt="MSSQL_QCM_FORMATION_Password?" promptNeeded="false" type="id_Password" value="enc:system.encryption.key.v1:AuNb/neVOzLZOgFzeEhCKpatFjHZbiKyo0cL0F2xLCR0vt4KVD8h7ZM="/>
+    <contextParameter xmi:id="_FS8RNaPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_AdditionalParams" prompt="MSSQL_QCM_FORMATION_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_FS8RNqPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Schema" prompt="MSSQL_QCM_FORMATION_Schema?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_FS8RN6POEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Login" prompt="MSSQL_QCM_FORMATION_Login?" promptNeeded="false" type="id_String" value="sa"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_FS8ROKPOEe2AKosNqwMujw" confirmationNeeded="false" name="PROD">
+    <contextParameter xmi:id="_FS8ROaPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Server" prompt="MSSQL_QCM_FORMATION_Server?" promptNeeded="false" type="id_String" value="192.168.2.248"/>
+    <contextParameter xmi:id="_FS8ROqPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Port" prompt="MSSQL_QCM_FORMATION_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_FS8RO6POEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Database" prompt="MSSQL_QCM_FORMATION_Database?" promptNeeded="false" type="id_String" value="ndqcm"/>
+    <contextParameter xmi:id="_FS8RPKPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Password" prompt="MSSQL_QCM_FORMATION_Password?" promptNeeded="false" type="id_Password" value="enc:system.encryption.key.v1:b2U8h5jg8ywVQA2neBGMU+UcA5eXKppozvJ6j8C3sfILoatVvYS3Ymw="/>
+    <contextParameter xmi:id="_FS8RPaPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_AdditionalParams" prompt="MSSQL_QCM_FORMATION_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_FS8RPqPOEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Schema" prompt="MSSQL_QCM_FORMATION_Schema?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_FS8RP6POEe2AKosNqwMujw" comment="" name="MSSQL_QCM_FORMATION_Login" prompt="MSSQL_QCM_FORMATION_Login?" promptNeeded="false" type="id_String" value="sa"/>
+  </talendfile:ContextType>
+</xmi:XMI>

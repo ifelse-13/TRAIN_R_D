@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_FTHQUKPOEe2AKosNqwMujw" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_FTHQUaPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Login" prompt="MYSQL_BOOND_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="etl"/>
+    <contextParameter xmi:id="_FTHQUqPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Password" prompt="MYSQL_BOOND_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:jMpO7v3HPEhtyXTfYyeQZTwQn+uvVGu8ULiLhCgjfjSOwAeBDB8I3giA"/>
+    <contextParameter xmi:id="_FTHQU6POEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Server" prompt="MYSQL_BOOND_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="apps-interne-2"/>
+    <contextParameter xmi:id="_FTHQVKPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Database" prompt="MYSQL_BOOND_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="boond"/>
+    <contextParameter xmi:id="_FTHQVaPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_AdditionalParams" prompt="MYSQL_BOOND_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="serverTimezone=GMT"/>
+    <contextParameter xmi:id="_FTHQVqPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Port" prompt="MYSQL_BOOND_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3308"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_FTHQV6POEe2AKosNqwMujw" confirmationNeeded="false" name="PROD">
+    <contextParameter xmi:id="_FTHQWKPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Login" prompt="MYSQL_BOOND_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="etl"/>
+    <contextParameter xmi:id="_FTHQWaPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Password" prompt="MYSQL_BOOND_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:IQ+rQgXLBa6qlI4au317b6odXzeN1XJmNugEyeK+fj9HkAFZWjMDOdP3"/>
+    <contextParameter xmi:id="_FTHQWqPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Server" prompt="MYSQL_BOOND_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="apps-interne-2"/>
+    <contextParameter xmi:id="_FTHQW6POEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Database" prompt="MYSQL_BOOND_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="boond"/>
+    <contextParameter xmi:id="_FTHQXKPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_AdditionalParams" prompt="MYSQL_BOOND_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="serverTimezone=GMT"/>
+    <contextParameter xmi:id="_FTHQXaPOEe2AKosNqwMujw" comment="" name="MYSQL_BOOND_Port" prompt="MYSQL_BOOND_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3308"/>
+  </talendfile:ContextType>
+</xmi:XMI>

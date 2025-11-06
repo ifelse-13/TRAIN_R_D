@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_j-2SAFxKEe2UkPdNolAl2w" name="Export_Silae_soldes_repos" dataPackage="_j-2SAVxKEe2UkPdNolAl2w" Server="Localhost 127.0.0.1" FilePath="D:/00_Production/Fichiers/in/SILAE/202208_Export Silae soldes repos.xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="3" FirstLineCaption="true" SheetName="Feuil1" firstColumn="1" thousandSeparator="' '" decimalSeparator="','" advancedSpearator="true" sheetList="Feuil1:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+    <sheetColumns>F</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_j-2SAVxKEe2UkPdNolAl2w" name="default" dataManager="_j-2SAFxKEe2UkPdNolAl2w">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_j-2SAlxKEe2UkPdNolAl2w" id="__N7H4FxJEe2UkPdNolAl2w" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j-2SA1xKEe2UkPdNolAl2w" label="Matricule" length="6" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j-2SBFxKEe2UkPdNolAl2w" label="Salarie" length="22" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j-2SBVxKEe2UkPdNolAl2w" label="Etablissement" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j-2SBlxKEe2UkPdNolAl2w" label="Solde_CP_N_1" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j-2SB1xKEe2UkPdNolAl2w" label="Solde_CP_N" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_j-2SCFxKEe2UkPdNolAl2w" label="Solde_RTT" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

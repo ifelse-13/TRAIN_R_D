@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_yRdlUVZUEe-ygNblOqL4uQ" name="zoho_metadata_fields" dataPackage="_yRdlUlZUEe-ygNblOqL4uQ" Server="Localhost 127.0.0.1" FilePath="D:/00_Production/Fichiers/in/Zoho/zoho_data_metadata_fields_001.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_yRdlUlZUEe-ygNblOqL4uQ" name="default" dataManager="_yRdlUVZUEe-ygNblOqL4uQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_yRdlU1ZUEe-ygNblOqL4uQ" id="_Zd1ToFZUEe-ygNblOqL4uQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlVFZUEe-ygNblOqL4uQ" label="Field_Id" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlVVZUEe-ygNblOqL4uQ" label="Module_Id" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlVlZUEe-ygNblOqL4uQ" label="Label" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlV1ZUEe-ygNblOqL4uQ" label="Api_Name" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlWFZUEe-ygNblOqL4uQ" label="Field_Data_Type" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlWVZUEe-ygNblOqL4uQ" label="Is_Custom" length="5" talendType="id_Boolean" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlWlZUEe-ygNblOqL4uQ" label="Maximum_Length" length="5" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlW1ZUEe-ygNblOqL4uQ" label="Decimal_Places" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlXFZUEe-ygNblOqL4uQ" label="Rounding_Precision" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlXVZUEe-ygNblOqL4uQ" label="Is_Unique" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlXlZUEe-ygNblOqL4uQ" label="Is_Encrypt" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlX1ZUEe-ygNblOqL4uQ" label="Formula_Return_Type" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlYFZUEe-ygNblOqL4uQ" label="Formula_Decimal_Places" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlYVZUEe-ygNblOqL4uQ" label="Preifx" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlYlZUEe-ygNblOqL4uQ" label="Suffix" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlY1ZUEe-ygNblOqL4uQ" label="Starting_Number" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlZFZUEe-ygNblOqL4uQ" label="Parent_Module_Id" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yRdlZVZUEe-ygNblOqL4uQ" label="Header_Label" length="27" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

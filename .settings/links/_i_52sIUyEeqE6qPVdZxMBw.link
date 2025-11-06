@@ -1,0 +1,26 @@
+{
+  "itemId" : "_i_52sIUyEeqE6qPVdZxMBw",
+  "contextList" : [ {
+    "contextName" : "PROD",
+    "repoId" : "_nShicIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FTHQWKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_BOOND_Login"
+    }, {
+      "id" : "_FTHQWaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_BOOND_Password"
+    }, {
+      "id" : "_FTHQWqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_BOOND_Server"
+    }, {
+      "id" : "_FTHQW6POEe2AKosNqwMujw",
+      "name" : "MYSQL_BOOND_Database"
+    }, {
+      "id" : "_FTHQXKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_BOOND_AdditionalParams"
+    }, {
+      "id" : "_FTHQXaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_BOOND_Port"
+    } ]
+  } ]
+}

@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="DEV" jobType="Standard">
+  <context confirmationNeeded="false" name="PROD">
+    <contextParameter comment="Filepath for the encryption crypto key file" name="encryption_filepath" prompt="encryption_filepath?" promptNeeded="false" repositoryContextId="_la2zgMWCEemFuICabNblXA" type="id_String" value="" internalId="_r74WQOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="Password for the encryption" name="encryption_password" prompt="encryption_password?" promptNeeded="false" repositoryContextId="_la2zgMWCEemFuICabNblXA" type="id_Password" value="" internalId="_r74WQew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="file_in_client_id" prompt="file_in_client_id?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/client_id.json" internalId="_r74WQuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="file_in_google_drive" prompt="file_in_google_drive?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/list_files_drive.json" internalId="_r74WQ-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_archives_root" prompt="folder_archives_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/archives/" internalId="_r74WROw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_in_root" prompt="folder_in_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/" internalId="_r74WRew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_logs" prompt="folder_logs?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/Logs/" internalId="_r74WRuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_out_log_sequenceur" prompt="folder_out_log_sequenceur?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Logs/Sequenceur_moodle_log.csv" internalId="_r74WR-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_out_root" prompt="folder_out_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/out/" internalId="_r74WSOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="script_python" prompt="script_python?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Scripts/Python/" internalId="_r74WSew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Password" prompt="Password?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_Password" value="enc:system.encryption.key.v1:PBXcQVDcSlnn32HA3JpYc0Dc55N2hjX/cSeajq3CGtohJGbxgMpwfFwEAD0IEzAceZJlOg==" internalId="_r74WSuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathListeFormation" prompt="PathListeFormation?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/CSVFile" internalId="_r74WS-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathNote" prompt="PathNote?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/chaud" internalId="_r74WTOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathNoteFroid" prompt="PathNoteFroid?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/froid" internalId="_r74WTew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathRadarNote" prompt="PathRadarNote?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/next-decision-joomla4/radars/fichiers" internalId="_r74WTuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Port" prompt="Port?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_Integer" value="22" internalId="_r74WT-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Server" prompt="Server?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="home339583552.1and1-data.host" internalId="_r74WUOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="User" prompt="User?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="acc104012508" internalId="_r74WUew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_AdditionalParams" prompt="MSSQL_QCM_FORMATION_AdditionalParams?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="" internalId="_r74WUuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Database" prompt="MSSQL_QCM_FORMATION_Database?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="ndqcm" internalId="_r74WU-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Login" prompt="MSSQL_QCM_FORMATION_Login?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="sa" internalId="_r74WVOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Password" prompt="MSSQL_QCM_FORMATION_Password?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_Password" value="enc:system.encryption.key.v1:lilvBoQos6WCvazniDREuIPCZtA3ieb0Z0PKaw7wc6/1BUN2xMl+lHs=" internalId="_r74WVew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Port" prompt="MSSQL_QCM_FORMATION_Port?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="1433" internalId="_r74WVuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Schema" prompt="MSSQL_QCM_FORMATION_Schema?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="" internalId="_r74WV-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Server" prompt="MSSQL_QCM_FORMATION_Server?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="192.168.2.248" internalId="_r74WWOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_AdditionalParams" prompt="MYSQL_DWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_r74WWew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Database" prompt="MYSQL_DWH_Database?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="datawarehouse" internalId="_r74WWuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Login" prompt="MYSQL_DWH_Login?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_r74WW-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Password" prompt="MYSQL_DWH_Password?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:Zh2I3cdpv1PhpEZKMS7rnPxKjpooFOa1XNrRbbFzYwpgj/xHqQ0qUJ1Q" internalId="_r74WXOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Port" prompt="MYSQL_DWH_Port?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_r74WXew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Server" prompt="MYSQL_DWH_Server?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_r74WXuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_AdditionalParams" prompt="MYSQL_ODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_r749UOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Database" prompt="MYSQL_ODS_Database?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="ods" internalId="_r749Uew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Login" prompt="MYSQL_ODS_Login?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_r749Uuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Password" prompt="MYSQL_ODS_Password?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:mo2cgWhw+jl3W+vJbjzSTRUBx9xBzdP+J9GHBrlsoJ6Hr7iS+Tu91vaE" internalId="_r749U-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Port" prompt="MYSQL_ODS_Port?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_r749VOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Server" prompt="MYSQL_ODS_Server?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_r749Vew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_accessToken" prompt="SERVICE_OPCON_accessToken?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r749Vuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_applicationName" prompt="SERVICE_OPCON_applicationName?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="nd-opcon" internalId="_r749V-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientId" prompt="SERVICE_OPCON_clientId?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r749WOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecret" prompt="SERVICE_OPCON_clientSecret?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_r749Wew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecretFile" prompt="SERVICE_OPCON_clientSecretFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r749Wuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_datastorePath" prompt="SERVICE_OPCON_datastorePath?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="C:/Users/OPCON/.credentials/talend-googledrive" internalId="_r749W-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyHost" prompt="SERVICE_OPCON_proxyHost?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="127.0.0.1" internalId="_r749XOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyPort" prompt="SERVICE_OPCON_proxyPort?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="8087" internalId="_r749Xew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_readTimeout" prompt="SERVICE_OPCON_readTimeout?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="30" internalId="_r749Xuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_serviceAccountFile" prompt="SERVICE_OPCON_serviceAccountFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="D:/00_Production/Scripts/Auth/nd-opcon-6912598d160b.json" internalId="_r749X-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslAlgorithm" prompt="SERVICE_OPCON_sslAlgorithm?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="SSL" internalId="_r749YOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStore" prompt="SERVICE_OPCON_sslTrustStore?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r749Yew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStorePassword" prompt="SERVICE_OPCON_sslTrustStorePassword?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_r749Yuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_application" prompt="log_application?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="Talend" internalId="_r749Y-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_body" prompt="log_body?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_r749ZOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_detail" prompt="log_detail?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r749Zew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_filename_formation" prompt="log_filename_formation?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r749Zuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_hostname" prompt="log_hostname?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="WIN2K19-BI-1" internalId="_r749Z-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_id" prompt="log_id?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_Integer" value="0" internalId="_r749aOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_message" prompt="log_message?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r749aew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_projet" prompt="log_projet?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="BI_INTERNE" internalId="_r749auw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_statut" prompt="log_statut?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="RUN" internalId="_r749a-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_type_trt" prompt="log_type_trt?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_r749bOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_url" prompt="log_url?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="https://emw1-cai.dm-em.informaticacloud.com/active-bpel/public/rt/2nOnnf46huUbmh13AVduCM/CentralLogs" internalId="_r749bew7Ee6Hc4vsJjESYQ"/>
+  </context>
+  <context confirmationNeeded="false" name="DEV">
+    <contextParameter comment="Filepath for the encryption crypto key file" name="encryption_filepath" prompt="encryption_filepath?" promptNeeded="false" repositoryContextId="_la2zgMWCEemFuICabNblXA" type="id_String" value="" internalId="_r749buw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="Password for the encryption" name="encryption_password" prompt="encryption_password?" promptNeeded="false" repositoryContextId="_la2zgMWCEemFuICabNblXA" type="id_Password" value="" internalId="_r749b-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="file_in_client_id" prompt="file_in_client_id?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/client_id.json" internalId="_r749cOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="file_in_google_drive" prompt="file_in_google_drive?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/list_files_drive.json" internalId="_r749cew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_archives_root" prompt="folder_archives_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/archives/" internalId="_r749cuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_in_root" prompt="folder_in_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/in/" internalId="_r749c-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_logs" prompt="folder_logs?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/Logs/" internalId="_r749dOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_out_log_sequenceur" prompt="folder_out_log_sequenceur?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Logs/Sequenceur_moodle_log.csv" internalId="_r749dew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_out_root" prompt="folder_out_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/out/" internalId="_r749duw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="script_python" prompt="script_python?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Scripts/Python/" internalId="_r749d-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Password" prompt="Password?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_Password" value="enc:system.encryption.key.v1:aHFJZ5vO61PkBxfoGxvQ1jQeWHtOiR+sdJamRAO+M8MqLqT47/V5wIbQARl/kexx" internalId="_r749eOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathListeFormation" prompt="PathListeFormation?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/CSVFile" internalId="_r749eew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathNote" prompt="PathNote?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/chaud" internalId="_r749euw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathNoteFroid" prompt="PathNoteFroid?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/froid" internalId="_r749e-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathRadarNote" prompt="PathRadarNote?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/next-decision-joomla4/radars/fichiers" internalId="_r749fOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Port" prompt="Port?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_Integer" value="22" internalId="_r749few7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Server" prompt="Server?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="home339583552.1and1-data.host" internalId="_r749fuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="User" prompt="User?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="u2045546994" internalId="_r749f-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_AdditionalParams" prompt="MSSQL_QCM_FORMATION_AdditionalParams?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="" internalId="_r749gOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Database" prompt="MSSQL_QCM_FORMATION_Database?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="ndqcm" internalId="_r749gew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Login" prompt="MSSQL_QCM_FORMATION_Login?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="sa" internalId="_r749guw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Password" prompt="MSSQL_QCM_FORMATION_Password?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_Password" value="enc:system.encryption.key.v1:8PpbXgwKnUFKT1xXpcC+VCIqdTjQGotRAWk3dTc8BmYzNFzH0UIKEQM=" internalId="_r749g-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Port" prompt="MSSQL_QCM_FORMATION_Port?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="1433" internalId="_r749hOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Schema" prompt="MSSQL_QCM_FORMATION_Schema?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="" internalId="_r749hew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Server" prompt="MSSQL_QCM_FORMATION_Server?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="192.168.2.248" internalId="_r749huw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_AdditionalParams" prompt="MYSQL_DWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_r749h-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Database" prompt="MYSQL_DWH_Database?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="datawarehouse_dev" internalId="_r749iOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Login" prompt="MYSQL_DWH_Login?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_r749iew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Password" prompt="MYSQL_DWH_Password?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:E6vhIbTGN2P8W/W0Czcz5iKE4AP+78ln6P6TA9BPhwOrULds9V0A2Nmp" internalId="_r749iuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Port" prompt="MYSQL_DWH_Port?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_r749i-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Server" prompt="MYSQL_DWH_Server?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_r749jOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_AdditionalParams" prompt="MYSQL_ODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_r749jew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Database" prompt="MYSQL_ODS_Database?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="ods_dev" internalId="_r749juw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Login" prompt="MYSQL_ODS_Login?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_r749j-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Password" prompt="MYSQL_ODS_Password?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:uwLgToKxU7mjXWe1zo3zRzkMAr0Vp+BnHtMLVpNN0+fyu2+zKb7OizVK" internalId="_r749kOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Port" prompt="MYSQL_ODS_Port?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_r749kew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Server" prompt="MYSQL_ODS_Server?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_r749kuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_accessToken" prompt="SERVICE_OPCON_accessToken?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r749k-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_applicationName" prompt="SERVICE_OPCON_applicationName?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="nd-opcon" internalId="_r749lOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientId" prompt="SERVICE_OPCON_clientId?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r749lew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecret" prompt="SERVICE_OPCON_clientSecret?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_r749luw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecretFile" prompt="SERVICE_OPCON_clientSecretFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r749l-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_datastorePath" prompt="SERVICE_OPCON_datastorePath?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="C:/Users/Administrateur/.credentials/talend-googledrive" internalId="_r749mOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyHost" prompt="SERVICE_OPCON_proxyHost?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="127.0.0.1" internalId="_r749mew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyPort" prompt="SERVICE_OPCON_proxyPort?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="8087" internalId="_r75kYOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_readTimeout" prompt="SERVICE_OPCON_readTimeout?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="30" internalId="_r75kYew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_serviceAccountFile" prompt="SERVICE_OPCON_serviceAccountFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="D:/00_Production/Scripts/Auth/nd-opcon-6912598d160b.json" internalId="_r75kYuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslAlgorithm" prompt="SERVICE_OPCON_sslAlgorithm?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="SSL" internalId="_r75kY-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStore" prompt="SERVICE_OPCON_sslTrustStore?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r75kZOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStorePassword" prompt="SERVICE_OPCON_sslTrustStorePassword?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_r75kZew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_application" prompt="log_application?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="Talend" internalId="_r75kZuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_body" prompt="log_body?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_r75kZ-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_detail" prompt="log_detail?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r75kaOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_filename_formation" prompt="log_filename_formation?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r75kaew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_hostname" prompt="log_hostname?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="WIN2K19-BI-1" internalId="_r75kauw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_id" prompt="log_id?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_Integer" value="0" internalId="_r75ka-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_message" prompt="log_message?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r75kbOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_projet" prompt="log_projet?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="BI_INTERNE" internalId="_r75kbew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_statut" prompt="log_statut?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="RUN" internalId="_r75kbuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_type_trt" prompt="log_type_trt?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_r75kb-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_url" prompt="log_url?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="https://emw1-cai.dm-em.informaticacloud.com/active-bpel/public/rt/2nOnnf46huUbmh13AVduCM/CentralLogs" internalId="_r75kcOw7Ee6Hc4vsJjESYQ"/>
+  </context>
+  <context confirmationNeeded="false" name="Default">
+    <contextParameter comment="Filepath for the encryption crypto key file" name="encryption_filepath" prompt="encryption_filepath?" promptNeeded="false" repositoryContextId="_la2zgMWCEemFuICabNblXA" type="id_String" value="" internalId="_r75kcew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="Password for the encryption" name="encryption_password" prompt="encryption_password?" promptNeeded="false" repositoryContextId="_la2zgMWCEemFuICabNblXA" type="id_Password" value="" internalId="_r75kcuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="file_in_client_id" prompt="file_in_client_id?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/client_id.json" internalId="_r75kc-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="file_in_google_drive" prompt="file_in_google_drive?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Fichiers/in/Formation/Moodle/list_files_drive.json" internalId="_r75kdOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_archives_root" prompt="folder_archives_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/archives/" internalId="_r75kdew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_in_root" prompt="folder_in_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/in/" internalId="_r75kduw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_logs" prompt="folder_logs?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/Logs/" internalId="_r75kd-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_out_log_sequenceur" prompt="folder_out_log_sequenceur?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Logs/Sequenceur_moodle_log.csv" internalId="_r75keOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="folder_out_root" prompt="folder_out_root?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/90_Développement/Fichiers/out/" internalId="_r75keew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="script_python" prompt="script_python?" promptNeeded="false" repositoryContextId="_k3qikIMOEeqgBYBLXZT7kg" type="id_String" value="D:/00_Production/Scripts/Python/" internalId="_r75keuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Password" prompt="Password?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_Password" value="enc:system.encryption.key.v1:81NX/z4i30jtkAFPKR0RTxBcQaejl9Es6cjlDkfya+MGTNDiiNsXXe28p26VvFF1" internalId="_r75ke-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathListeFormation" prompt="PathListeFormation?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/CSVFile" internalId="_r75kfOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathNote" prompt="PathNote?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/chaud" internalId="_r75kfew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathNoteFroid" prompt="PathNoteFroid?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/eval-formation/public/export/froid" internalId="_r75kfuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="PathRadarNote" prompt="PathRadarNote?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="/next-decision-joomla4/radars/fichiers" internalId="_r75kf-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Port" prompt="Port?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_Integer" value="22" internalId="_r75kgOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="Server" prompt="Server?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="home339583552.1and1-data.host" internalId="_r75kgew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="User" prompt="User?" promptNeeded="false" repositoryContextId="_mDzJYO8wEemg_O3u3x73Rg" type="id_String" value="u2045546994" internalId="_r75kguw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_AdditionalParams" prompt="MSSQL_QCM_FORMATION_AdditionalParams?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="" internalId="_r75kg-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Database" prompt="MSSQL_QCM_FORMATION_Database?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="ndqcm" internalId="_r75khOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Login" prompt="MSSQL_QCM_FORMATION_Login?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="sa" internalId="_r75khew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Password" prompt="MSSQL_QCM_FORMATION_Password?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_Password" value="enc:system.encryption.key.v1:eej7ft/kFZSnbqxghv+1LWHFUSPEl9an4rfeo0+fDjfjV2NZOhtdPOk=" internalId="_r75khuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Port" prompt="MSSQL_QCM_FORMATION_Port?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="1433" internalId="_r75kh-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Schema" prompt="MSSQL_QCM_FORMATION_Schema?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="" internalId="_r75kiOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MSSQL_QCM_FORMATION_Server" prompt="MSSQL_QCM_FORMATION_Server?" promptNeeded="false" repositoryContextId="_u1yl4JduEeuelf90d79_6Q" type="id_String" value="192.168.2.248" internalId="_r75kiew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_AdditionalParams" prompt="MYSQL_DWH_AdditionalParams?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_r75kiuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Database" prompt="MYSQL_DWH_Database?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="datawarehouse_dev" internalId="_r75ki-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Login" prompt="MYSQL_DWH_Login?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_r75kjOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Password" prompt="MYSQL_DWH_Password?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:FjKtMmE4aMEXj3WmEMyxlvBY/F3dOzvp5Nm2tbrxoettCqYYxb2JcZ82" internalId="_r75kjew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Port" prompt="MYSQL_DWH_Port?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_r75kjuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_DWH_Server" prompt="MYSQL_DWH_Server?" promptNeeded="false" repositoryContextId="_gWe9YIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_r75kj-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_AdditionalParams" prompt="MYSQL_ODS_AdditionalParams?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="serverTimezone=GMT" internalId="_r75kkOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Database" prompt="MYSQL_ODS_Database?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="ods" internalId="_r75kkew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Login" prompt="MYSQL_ODS_Login?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="etl" internalId="_r75kkuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Password" prompt="MYSQL_ODS_Password?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_Password" value="enc:system.encryption.key.v1:WYFPom0/QQMV1q8r9PwIayEJkdYxfk0azIigUgO9Kh9BGsQhAzHmU7qG" internalId="_r75kk-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Port" prompt="MYSQL_ODS_Port?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="3308" internalId="_r75klOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="MYSQL_ODS_Server" prompt="MYSQL_ODS_Server?" promptNeeded="false" repositoryContextId="_QZKlEIUyEeqE6qPVdZxMBw" type="id_String" value="apps-interne-2" internalId="_r75klew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_accessToken" prompt="SERVICE_OPCON_accessToken?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r75kluw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_applicationName" prompt="SERVICE_OPCON_applicationName?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="nd-opcon" internalId="_r75kl-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientId" prompt="SERVICE_OPCON_clientId?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r75kmOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecret" prompt="SERVICE_OPCON_clientSecret?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_r75kmew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_clientSecretFile" prompt="SERVICE_OPCON_clientSecretFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r75kmuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_datastorePath" prompt="SERVICE_OPCON_datastorePath?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="C:/Users/Administrateur/.credentials/talend-googledrive" internalId="_r75km-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyHost" prompt="SERVICE_OPCON_proxyHost?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="127.0.0.1" internalId="_r75knOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_proxyPort" prompt="SERVICE_OPCON_proxyPort?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="8087" internalId="_r75knew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_readTimeout" prompt="SERVICE_OPCON_readTimeout?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Integer" value="30" internalId="_r75knuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_serviceAccountFile" prompt="SERVICE_OPCON_serviceAccountFile?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="D:/00_Production/Scripts/Auth/nd-opcon-6912598d160b.json" internalId="_r75kn-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslAlgorithm" prompt="SERVICE_OPCON_sslAlgorithm?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="SSL" internalId="_r75koOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStore" prompt="SERVICE_OPCON_sslTrustStore?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_String" value="" internalId="_r75koew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="SERVICE_OPCON_sslTrustStorePassword" prompt="SERVICE_OPCON_sslTrustStorePassword?" promptNeeded="false" repositoryContextId="_lSIJUOUPEe6TI4yDi9ZV-A" type="id_Password" value="" internalId="_r75kouw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_application" prompt="log_application?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="Talend" internalId="_r75ko-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_body" prompt="log_body?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_r75kpOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_detail" prompt="log_detail?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r75kpew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_filename_formation" prompt="log_filename_formation?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r75kpuw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_hostname" prompt="log_hostname?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="WIN2K19-BI-1" internalId="_r75kp-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_id" prompt="log_id?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_Integer" value="0" internalId="_r75kqOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_message" prompt="log_message?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="vide" internalId="_r75kqew7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_projet" prompt="log_projet?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="BI_INTERNE" internalId="_r75kquw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_statut" prompt="log_statut?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="RUN" internalId="_r75kq-w7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_type_trt" prompt="log_type_trt?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="" internalId="_r75krOw7Ee6Hc4vsJjESYQ"/>
+    <contextParameter comment="" name="log_url" prompt="log_url?" promptNeeded="false" repositoryContextId="_Og5gMIYUEeqYV9PeZza7fQ" type="id_String" value="https://emw1-cai.dm-em.informaticacloud.com/active-bpel/public/rt/2nOnnf46huUbmh13AVduCM/CentralLogs" internalId="_r75krew7Ee6Hc4vsJjESYQ"/>
+  </context>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="192" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;D:/Application/Formation/01_CONFIG/settingsPROD.ini&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;==&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:GeFTx8Rx35vBi2GN7uOdYorE6jPEvfEx4fWjBybo" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;C:/TOS_DI-20211109_1610-V8.0.1/TOS_DI-20211109_1610-V8.0.1/workspace/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="tJDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:sTUP4nyvulQrZMl3c5dkRPD+ZIdotjW97rmsIy+v" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_a6gW0IPHEeqE6qPVdZxMBw" name="DataOperation"/>
+    <routinesParameter id="_a7P9sIPHEeqE6qPVdZxMBw" name="Mathematical"/>
+    <routinesParameter id="_a7P9uoPHEeqE6qPVdZxMBw" name="Numeric"/>
+    <routinesParameter id="_a7ZusIPHEeqE6qPVdZxMBw" name="Relational"/>
+    <routinesParameter id="_a7ZuuoPHEeqE6qPVdZxMBw" name="StringHandling"/>
+    <routinesParameter id="_a7jfsIPHEeqE6qPVdZxMBw" name="TalendDataGenerator"/>
+    <routinesParameter id="_a7jfuoPHEeqE6qPVdZxMBw" name="TalendDate"/>
+    <routinesParameter id="_a7spqYPHEeqE6qPVdZxMBw" name="TalendStringUtil"/>
+    <routinesParameter id="_a7jfxIPHEeqE6qPVdZxMBw" name="TalendString"/>
+    <routinesParameter id="_3InZgPulEeyCEclATvv4dg" name="Hachage"/>
+    <routinesParameter id="_YrfLgB9MEeufz5hdgex_uQ" name="Utils"/>
+  </parameters>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="-18" offsetLabelY="37" posX="-64" posY="736">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_1" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="Lecture_Note"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="REPORTING_FORMATION:_y9fkMMWlEemoItJNV7D7kQ"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Recuperation Note"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_1"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="608">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_2" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="Liste_FormationConfirmees"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="REPORTING_FORMATION:_pyZncMXCEemCtfh0kgGoJA"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Récupération Liste Formation"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_2"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="1248">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_4" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="Alim_FaitFormation"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="REPORTING_FORMATION:_zMn9YOh4EemM8qrh12FAvQ"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="Alim Fait"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_4"/>
+  </node>
+  <node componentName="tFTPGet" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="192">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFTPGet_2" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="context.Server"/>
+    <elementParameter field="TEXT" name="PORT" value="context.Port"/>
+    <elementParameter field="TEXT" name="FTPS_PORT" value="22" show="false"/>
+    <elementParameter field="TEXT" name="USERNAME" value="context.User"/>
+    <elementParameter field="PASSWORD" name="PASSWORD" value="enc:system.encryption.key.v1:VKs7h7PLokf+++YTqi/FBDd4IMX+fKf+fd2qcWECHtYR7arcEJkI7morfW4="/>
+    <elementParameter field="CHECK" name="SFTP" value="true"/>
+    <elementParameter field="CHECK" name="FTPS" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="AUTH_METHOD" value="PUBLIC_KEY_AND_PASSWORD"/>
+    <elementParameter field="FILE" name="PRIVATEKEY" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASSPHRASE" value="enc:system.encryption.key.v1:gCwIbdPFmqUGCNHt26xsIcmAxPTAQHdAb6LCk8TZ"/>
+    <elementParameter field="FILE" name="KEYSTORE_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="KEYSTORE_PASS" value="enc:system.encryption.key.v1:XzYwkN5CZkGzhPVGx4De+YiVfv64snAqtF1ZiZ2i" show="false"/>
+    <elementParameter field="DIRECTORY" name="LOCALDIR" value="context.folder_in_root + &quot;Formation/Chaud&quot;"/>
+    <elementParameter field="TEXT" name="REMOTEDIR" value="context.PathNote"/>
+    <elementParameter field="CHECK" name="MOVE_TO_THE_CURRENT_DIRECTORY" value="true" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="MODE" value="ascii" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="OVERWRITE" value="always" show="false"/>
+    <elementParameter field="CHECK" name="APPEND" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="SFTPOVERWRITE" value="overwrite"/>
+    <elementParameter field="CHECK" name="PERL5_REGEX" value="false"/>
+    <elementParameter field="TABLE" name="FILES">
+      <elementValue elementRef="FILEMASK" value="&quot;*.csv&quot;"/>
+    </elementParameter>
+    <elementParameter field="CLOSED_LIST" name="CONNECT_MODE" value="PASSIVE" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="SECURITY_MODE" value="IMPLICIT" show="false"/>
+    <elementParameter field="CHECK" name="USE_ENCODING" value="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="USE_PROXY" value="false"/>
+    <elementParameter field="TEXT" name="PROXY_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROXY_PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROXY_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PROXY_PASSWORD" value="enc:system.encryption.key.v1:B+x8j1cTpZrJmvkfjM7m2Xo+oTQrZAXsb/6bA2gh" show="false"/>
+    <elementParameter field="CHECK" name="IGNORE_FAILURE_AT_QUIT" value="false" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_MESSAGE" value="false"/>
+    <elementParameter field="OPENED_LIST" name="FTPS_PROT" value="&quot;P&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FTPS_PROTECTION_BUFF_SIZE" value="0" show="false"/>
+    <elementParameter field="CHECK" name="REMOTE_VERIFICATION" value="true" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_TIMEOUT" value="0"/>
+    <elementParameter field="CHECK" name="USE_STRICT_REPLY_PARSING" value="true"/>
+    <elementParameter field="TEXT" name="LABEL" value="DL Note FTP Chaud"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tFTPGet_2"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="928">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_5" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="formation_qcm_results"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="BI_INTERNE:_rag9cG-QEeuqDt7JsXSjlQ"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_5"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="192" posY="1088">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_6" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="save_formations_to_cloud"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="BI_INTERNE:_4Okb8I17EeyiRI3hcA0v2w"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_6"/>
+  </node>
+  <node componentName="tFTPGet" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="320">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFTPGet_4" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="context.Server"/>
+    <elementParameter field="TEXT" name="PORT" value="context.Port"/>
+    <elementParameter field="TEXT" name="FTPS_PORT" value="22" show="false"/>
+    <elementParameter field="TEXT" name="USERNAME" value="context.User"/>
+    <elementParameter field="PASSWORD" name="PASSWORD" value="enc:system.encryption.key.v1:iPMh17d6ahhliTqHQnXjVMqwQudMetT7OIq35fr/CCH3E2GU/K9MJo5YtEE="/>
+    <elementParameter field="CHECK" name="SFTP" value="true"/>
+    <elementParameter field="CHECK" name="FTPS" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="AUTH_METHOD" value="PASSWORD"/>
+    <elementParameter field="FILE" name="PRIVATEKEY" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASSPHRASE" value="enc:system.encryption.key.v1:/Aq89/5X+0vJX04OtuH/WG6q7xDGdk2FWiOhMJOp" show="false"/>
+    <elementParameter field="FILE" name="KEYSTORE_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="KEYSTORE_PASS" value="enc:system.encryption.key.v1:5mrrgcikKjPfc6o099F1ir++7QgSsLDE7nSCviNG" show="false"/>
+    <elementParameter field="DIRECTORY" name="LOCALDIR" value="context.folder_in_root + &quot;Formation/Froid&quot;"/>
+    <elementParameter field="TEXT" name="REMOTEDIR" value="context.PathNoteFroid"/>
+    <elementParameter field="CHECK" name="MOVE_TO_THE_CURRENT_DIRECTORY" value="true" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="MODE" value="ascii" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="OVERWRITE" value="always" show="false"/>
+    <elementParameter field="CHECK" name="APPEND" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="SFTPOVERWRITE" value="overwrite"/>
+    <elementParameter field="CHECK" name="PERL5_REGEX" value="false"/>
+    <elementParameter field="TABLE" name="FILES">
+      <elementValue elementRef="FILEMASK" value="&quot;*.csv&quot;"/>
+    </elementParameter>
+    <elementParameter field="CLOSED_LIST" name="CONNECT_MODE" value="PASSIVE" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="SECURITY_MODE" value="IMPLICIT" show="false"/>
+    <elementParameter field="CHECK" name="USE_ENCODING" value="true"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;UTF-8&quot;"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="UTF-8"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="USE_PROXY" value="false"/>
+    <elementParameter field="TEXT" name="PROXY_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROXY_PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROXY_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PROXY_PASSWORD" value="enc:system.encryption.key.v1:XaioVNUc9uTSw7je/P3PRbk2g2WPxQJYJ0YUEdc5" show="false"/>
+    <elementParameter field="CHECK" name="IGNORE_FAILURE_AT_QUIT" value="false" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_MESSAGE" value="false"/>
+    <elementParameter field="OPENED_LIST" name="FTPS_PROT" value="&quot;P&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FTPS_PROTECTION_BUFF_SIZE" value="0" show="false"/>
+    <elementParameter field="CHECK" name="REMOTE_VERIFICATION" value="true" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_TIMEOUT" value="0"/>
+    <elementParameter field="CHECK" name="USE_STRICT_REPLY_PARSING" value="true"/>
+    <elementParameter field="TEXT" name="LABEL" value="DL Note FTP Froid"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tFTPGet_4"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="1088">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_3" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="Alim_Dimension"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="BI_INTERNE:_zC63sMjPEemCtfh0kgGoJA"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_3"/>
+  </node>
+  <node componentName="tREST" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="32">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tREST_1" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;https://eval-formation.next-decision.fr/export.php&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="METHOD" value="GET"/>
+    <elementParameter field="TABLE" name="HEADERS"/>
+    <elementParameter field="MEMO" name="BODY" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tREST_1">
+      <column defaultValue="" key="false" length="0" name="Body" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="0" name="ERROR_CODE" nullable="true" precision="0" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="1440">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_7" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="NOTES_FORMATION_VERS_SITE_WEB"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="BI_NEXT:_ppa4kH1OEe2nSpO8CSKahg"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_7"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="448">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_8" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="recup_dimcategoriequestion"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="DEV"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="BI_INTERNE:_kQRAcCjHEeufz5hdgex_uQ"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS"/>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tRunJob_8"/>
+  </node>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tRunJob_1" offsetLabelX="0" offsetLabelY="0" source="tRunJob_1" target="tRunJob_5">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk4" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tRunJob_2" offsetLabelX="0" offsetLabelY="0" source="tRunJob_2" target="tRunJob_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk2" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tRunJob_4" offsetLabelX="0" offsetLabelY="0" source="tRunJob_4" target="tRunJob_7">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk13" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tFTPGet_2" offsetLabelX="0" offsetLabelY="0" source="tFTPGet_2" target="tFTPGet_4">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk6" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tRunJob_5" offsetLabelX="0" offsetLabelY="0" source="tRunJob_5" target="tRunJob_3">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk3" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tFTPGet_4" offsetLabelX="0" offsetLabelY="0" source="tFTPGet_4" target="tRunJob_8">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk1" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tRunJob_3" offsetLabelX="0" offsetLabelY="0" outputId="1" source="tRunJob_3" target="tRunJob_4">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk7" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tRunJob_3" offsetLabelX="0" offsetLabelY="0" outputId="2" source="tRunJob_3" target="tRunJob_6">
+    <elementParameter field="CHECK" name="ACTIVATE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk8" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tREST_1" offsetLabelX="0" offsetLabelY="0" source="tREST_1" target="tFTPGet_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk11" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tRunJob_8" offsetLabelX="0" offsetLabelY="0" source="tRunJob_8" target="tRunJob_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk12" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_2" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_4" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFTPGet_2" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_5" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_6" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFTPGet_4" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_3" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tREST_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_7" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_8" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

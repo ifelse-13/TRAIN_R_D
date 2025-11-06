@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_19gMUW-WEeuqDt7JsXSjlQ" name="formation_liens_vers_site_formation" dataPackage="_19gzYG-WEeuqDt7JsXSjlQ" Server="Localhost 127.0.0.1" FilePath="D:/00_Production/Fichiers/in/Formation/Liens vers site formation.xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="Feuil1" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" selectAllSheets="true" sheetList="Feuil1:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_19gzYG-WEeuqDt7JsXSjlQ" name="default" dataManager="_19gMUW-WEeuqDt7JsXSjlQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_19gzYW-WEeuqDt7JsXSjlQ" id="_KFsfEG-WEeuqDt7JsXSjlQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_19gzYm-WEeuqDt7JsXSjlQ" label="Noms_des_formations__competences" length="33" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_19gzY2-WEeuqDt7JsXSjlQ" label="Page_cible" length="101" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_19gzZG-WEeuqDt7JsXSjlQ" label="Column2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

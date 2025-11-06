@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendJSON="http://www.talend.org/json" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendJSON:JSONFileConnection xmi:id="_AiWzoYYSEeqYV9PeZza7fQ" name="output_json" dataPackage="_AiWzo4YSEeqYV9PeZza7fQ" JSONFilePath="D:/90_Développement/format/json/output_logging.json" Encoding="UTF-8" inputModel="false" outputFilePath="">
+    <loop xmi:id="_AiWzooYSEeqYV9PeZza7fQ" JSONPath="/out_id_task" RelatedColumn="out_id_task" Attribute="main" Order="2" Type="id_Integer"/>
+  </TalendJSON:JSONFileConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_AiWzo4YSEeqYV9PeZza7fQ" name="default" dataManager="_AiWzoYYSEeqYV9PeZza7fQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_AiWzpIYSEeqYV9PeZza7fQ" id="_w8lYoIYREeqYV9PeZza7fQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AiWzpYYSEeqYV9PeZza7fQ" name="out_id_task" label="out_id_task" talendType="id_Integer"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

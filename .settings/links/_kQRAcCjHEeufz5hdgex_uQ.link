@@ -1,0 +1,337 @@
+{
+  "itemId" : "_kQRAcCjHEeufz5hdgex_uQ",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_1IptMIRgEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FX9UEaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_accessToken"
+    }, {
+      "id" : "_FX9UFaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_applicationName"
+    }, {
+      "id" : "_FX9UHKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientId"
+    }, {
+      "id" : "_FX9UGqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientSecret"
+    }, {
+      "id" : "_FX9UF6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientSecretFile"
+    }, {
+      "id" : "_FX9UFKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_datastorePath"
+    }, {
+      "id" : "_FX9UHqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_folder_question_qcm_formation"
+    }, {
+      "id" : "_FX9UGaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_oAuthMethod"
+    }, {
+      "id" : "_FX9UEqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_proxyHost"
+    }, {
+      "id" : "_FX9UFqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_proxyPort"
+    }, {
+      "id" : "_FX9UE6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_serviceAccountFile"
+    }, {
+      "id" : "_FX9UG6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslAlgorithm"
+    }, {
+      "id" : "_FX9UHaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslTrustStore"
+    }, {
+      "id" : "_FX9UGKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslTrustStorePassword"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_QZKlEIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FXgBHKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_AdditionalParams"
+    }, {
+      "id" : "_FXgBG6POEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Database"
+    }, {
+      "id" : "_FXgBGKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Login"
+    }, {
+      "id" : "_FXgBGaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Password"
+    }, {
+      "id" : "_FXgBHaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Port"
+    }, {
+      "id" : "_FXgBGqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Server"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_lSIJUOUPEe6TI4yDi9ZV-A",
+    "parameterList" : [ {
+      "id" : "_aQ5ORuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_applicationName"
+    }, {
+      "id" : "_aQ5OR-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_readTimeout"
+    }, {
+      "id" : "_aQ5OReXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslTrustStorePassword"
+    }, {
+      "id" : "_aQ5OQeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_serviceAccountFile"
+    }, {
+      "id" : "_aQ5OQuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_datastorePath"
+    }, {
+      "id" : "_aQ5OSuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_accessToken"
+    }, {
+      "id" : "_aQ5OSeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslAlgorithm"
+    }, {
+      "id" : "_aQ5OS-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslTrustStore"
+    }, {
+      "id" : "_aQ5OTeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_proxyHost"
+    }, {
+      "id" : "_aQ5OSOXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientId"
+    }, {
+      "id" : "_aQ5OTOXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientSecret"
+    }, {
+      "id" : "_aQ5OQ-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_proxyPort"
+    }, {
+      "id" : "_aQ5OROXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientSecretFile"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_1IptMIRgEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FX9UIKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_accessToken"
+    }, {
+      "id" : "_FX9UJKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_applicationName"
+    }, {
+      "id" : "_FX9UK6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientId"
+    }, {
+      "id" : "_FX9UKaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientSecret"
+    }, {
+      "id" : "_FX9UJqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientSecretFile"
+    }, {
+      "id" : "_FX9UI6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_datastorePath"
+    }, {
+      "id" : "_FX9ULaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_folder_question_qcm_formation"
+    }, {
+      "id" : "_FX9UKKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_oAuthMethod"
+    }, {
+      "id" : "_FX9UIaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_proxyHost"
+    }, {
+      "id" : "_FX9UJaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_proxyPort"
+    }, {
+      "id" : "_FX9UIqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_serviceAccountFile"
+    }, {
+      "id" : "_FX9UKqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslAlgorithm"
+    }, {
+      "id" : "_FX9ULKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslTrustStore"
+    }, {
+      "id" : "_FX9UJ6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslTrustStorePassword"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_QZKlEIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FXgBHKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_AdditionalParams"
+    }, {
+      "id" : "_FXgBG6POEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Database"
+    }, {
+      "id" : "_FXgBGKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Login"
+    }, {
+      "id" : "_FXgBGaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Password"
+    }, {
+      "id" : "_FXgBHaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Port"
+    }, {
+      "id" : "_FXgBGqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Server"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_lSIJUOUPEe6TI4yDi9ZV-A",
+    "parameterList" : [ {
+      "id" : "_aQ5OVOXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_applicationName"
+    }, {
+      "id" : "_aQ5OVeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_readTimeout"
+    }, {
+      "id" : "_aQ5OU-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslTrustStorePassword"
+    }, {
+      "id" : "_aQ5OT-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_serviceAccountFile"
+    }, {
+      "id" : "_aQ5OUOXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_datastorePath"
+    }, {
+      "id" : "_aQ5OWOXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_accessToken"
+    }, {
+      "id" : "_aQ5OV-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslAlgorithm"
+    }, {
+      "id" : "_aQ5OWeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslTrustStore"
+    }, {
+      "id" : "_aQ5OW-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_proxyHost"
+    }, {
+      "id" : "_aQ5OVuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientId"
+    }, {
+      "id" : "_aQ5OWuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientSecret"
+    }, {
+      "id" : "_aQ5OUeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_proxyPort"
+    }, {
+      "id" : "_aQ5OUuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientSecretFile"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_1IptMIRgEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FX9UEaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_accessToken"
+    }, {
+      "id" : "_FX9UFaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_applicationName"
+    }, {
+      "id" : "_FX9UHKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientId"
+    }, {
+      "id" : "_FX9UGqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientSecret"
+    }, {
+      "id" : "_FX9UF6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_clientSecretFile"
+    }, {
+      "id" : "_FX9UFKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_datastorePath"
+    }, {
+      "id" : "_FX9UHqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_folder_question_qcm_formation"
+    }, {
+      "id" : "_FX9UGaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_oAuthMethod"
+    }, {
+      "id" : "_FX9UEqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_proxyHost"
+    }, {
+      "id" : "_FX9UFqPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_proxyPort"
+    }, {
+      "id" : "_FX9UE6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_serviceAccountFile"
+    }, {
+      "id" : "_FX9UG6POEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslAlgorithm"
+    }, {
+      "id" : "_FX9UHaPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslTrustStore"
+    }, {
+      "id" : "_FX9UGKPOEe2AKosNqwMujw",
+      "name" : "BI_INTERNE_DRIVE_sslTrustStorePassword"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_QZKlEIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FXgBFaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_AdditionalParams"
+    }, {
+      "id" : "_FXgBFKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Database"
+    }, {
+      "id" : "_FXgBEaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Login"
+    }, {
+      "id" : "_FXgBEqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Password"
+    }, {
+      "id" : "_FXgBFqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Port"
+    }, {
+      "id" : "_FXgBE6POEe2AKosNqwMujw",
+      "name" : "MYSQL_ODS_Server"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_lSIJUOUPEe6TI4yDi9ZV-A",
+    "parameterList" : [ {
+      "id" : "_aQ5ORuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_applicationName"
+    }, {
+      "id" : "_aQ5OR-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_readTimeout"
+    }, {
+      "id" : "_aQ5OReXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslTrustStorePassword"
+    }, {
+      "id" : "_aQ5OQeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_serviceAccountFile"
+    }, {
+      "id" : "_aQ5OQuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_datastorePath"
+    }, {
+      "id" : "_aQ5OSuXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_accessToken"
+    }, {
+      "id" : "_aQ5OSeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslAlgorithm"
+    }, {
+      "id" : "_aQ5OS-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_sslTrustStore"
+    }, {
+      "id" : "_aQ5OTeXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_proxyHost"
+    }, {
+      "id" : "_aQ5OSOXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientId"
+    }, {
+      "id" : "_aQ5OTOXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientSecret"
+    }, {
+      "id" : "_aQ5OQ-XEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_proxyPort"
+    }, {
+      "id" : "_aQ5OROXEEe6VQ57ZWitQsQ",
+      "name" : "SERVICE_OPCON_clientSecretFile"
+    } ]
+  } ]
+}

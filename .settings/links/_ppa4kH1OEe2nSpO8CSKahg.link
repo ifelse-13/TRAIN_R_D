@@ -1,0 +1,154 @@
+{
+  "itemId" : "_ppa4kH1OEe2nSpO8CSKahg",
+  "contextList" : [ {
+    "contextName" : "PROD",
+    "repoId" : "_k3qikIMOEeqgBYBLXZT7kg",
+    "parameterList" : [ {
+      "id" : "_Fao0r6POEe2AKosNqwMujw",
+      "name" : "file_in_client_id"
+    }, {
+      "id" : "_Fao0rqPOEe2AKosNqwMujw",
+      "name" : "file_in_google_drive"
+    }, {
+      "id" : "_Fao0rKPOEe2AKosNqwMujw",
+      "name" : "folder_archives_root"
+    }, {
+      "id" : "_Fao0qaPOEe2AKosNqwMujw",
+      "name" : "folder_in_root"
+    }, {
+      "id" : "_Fao0raPOEe2AKosNqwMujw",
+      "name" : "folder_out_log_sequenceur"
+    }, {
+      "id" : "_Fao0q6POEe2AKosNqwMujw",
+      "name" : "folder_out_root"
+    }, {
+      "id" : "_Fao0qqPOEe2AKosNqwMujw",
+      "name" : "script_python"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_gWe9YIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FTRBXKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_AdditionalParams"
+    }, {
+      "id" : "_FTRBW6POEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Database"
+    }, {
+      "id" : "_FTRBWKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Login"
+    }, {
+      "id" : "_FTRBWaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Password"
+    }, {
+      "id" : "_FTRBXaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Port"
+    }, {
+      "id" : "_FTRBWqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Server"
+    } ]
+  }, {
+    "contextName" : "PROD",
+    "repoId" : "_mDzJYO8wEemg_O3u3x73Rg",
+    "parameterList" : [ {
+      "id" : "_FXzjGaPOEe2AKosNqwMujw",
+      "name" : "User"
+    }, {
+      "id" : "_FXzjGqPOEe2AKosNqwMujw",
+      "name" : "Server"
+    }, {
+      "id" : "_FXzjHqPOEe2AKosNqwMujw",
+      "name" : "PathListeFormation"
+    }, {
+      "id" : "_FXzjH6POEe2AKosNqwMujw",
+      "name" : "PathNoteFroid"
+    }, {
+      "id" : "_FXzjG6POEe2AKosNqwMujw",
+      "name" : "Port"
+    }, {
+      "id" : "_FXzjHaPOEe2AKosNqwMujw",
+      "name" : "PathNote"
+    }, {
+      "id" : "_FXzjHKPOEe2AKosNqwMujw",
+      "name" : "Password"
+    }, {
+      "id" : "_GHjMUb5ZEe2Rju8XxKkO1w",
+      "name" : "PathRadarNote"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_k3qikIMOEeqgBYBLXZT7kg",
+    "parameterList" : [ {
+      "id" : "_Fao0p6POEe2AKosNqwMujw",
+      "name" : "file_in_client_id"
+    }, {
+      "id" : "_Fao0pqPOEe2AKosNqwMujw",
+      "name" : "file_in_google_drive"
+    }, {
+      "id" : "_Fao0pKPOEe2AKosNqwMujw",
+      "name" : "folder_archives_root"
+    }, {
+      "id" : "_Fao0oaPOEe2AKosNqwMujw",
+      "name" : "folder_in_root"
+    }, {
+      "id" : "_Fao0paPOEe2AKosNqwMujw",
+      "name" : "folder_out_log_sequenceur"
+    }, {
+      "id" : "_Fao0o6POEe2AKosNqwMujw",
+      "name" : "folder_out_root"
+    }, {
+      "id" : "_Fao0oqPOEe2AKosNqwMujw",
+      "name" : "script_python"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_gWe9YIUyEeqE6qPVdZxMBw",
+    "parameterList" : [ {
+      "id" : "_FTRBVaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_AdditionalParams"
+    }, {
+      "id" : "_FTRBVKPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Database"
+    }, {
+      "id" : "_FTRBUaPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Login"
+    }, {
+      "id" : "_FTRBUqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Password"
+    }, {
+      "id" : "_FTRBVqPOEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Port"
+    }, {
+      "id" : "_FTRBU6POEe2AKosNqwMujw",
+      "name" : "MYSQL_DWH_Server"
+    } ]
+  }, {
+    "contextName" : "DEV",
+    "repoId" : "_mDzJYO8wEemg_O3u3x73Rg",
+    "parameterList" : [ {
+      "id" : "_FXzjEaPOEe2AKosNqwMujw",
+      "name" : "User"
+    }, {
+      "id" : "_FXzjEqPOEe2AKosNqwMujw",
+      "name" : "Server"
+    }, {
+      "id" : "_FXzjFqPOEe2AKosNqwMujw",
+      "name" : "PathListeFormation"
+    }, {
+      "id" : "_FXzjF6POEe2AKosNqwMujw",
+      "name" : "PathNoteFroid"
+    }, {
+      "id" : "_FXzjE6POEe2AKosNqwMujw",
+      "name" : "Port"
+    }, {
+      "id" : "_FXzjFaPOEe2AKosNqwMujw",
+      "name" : "PathNote"
+    }, {
+      "id" : "_FXzjFKPOEe2AKosNqwMujw",
+      "name" : "Password"
+    }, {
+      "id" : "_GHjMUL5ZEe2Rju8XxKkO1w",
+      "name" : "PathRadarNote"
+    } ]
+  } ]
+}

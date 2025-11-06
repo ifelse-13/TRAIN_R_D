@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_aQ5OQOXEEe6VQ57ZWitQsQ" confirmationNeeded="false" name="DEV">
+    <contextParameter xmi:id="_aQ5OQeXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_serviceAccountFile" prompt="SERVICE_OPCON_serviceAccountFile?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="D:/00_Production/Scripts/Auth/nd-opcon-6912598d160b.json"/>
+    <contextParameter xmi:id="_aQ5OQuXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_datastorePath" prompt="SERVICE_OPCON_datastorePath?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="C:/Users/Administrateur/.credentials/talend-googledrive"/>
+    <contextParameter xmi:id="_aQ5OQ-XEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_proxyPort" prompt="SERVICE_OPCON_proxyPort?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="8087"/>
+    <contextParameter xmi:id="_aQ5OROXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_clientSecretFile" prompt="SERVICE_OPCON_clientSecretFile?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_aQ5OReXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_sslTrustStorePassword" prompt="SERVICE_OPCON_sslTrustStorePassword?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_aQ5ORuXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_applicationName" prompt="SERVICE_OPCON_applicationName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="nd-opcon"/>
+    <contextParameter xmi:id="_aQ5OR-XEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_readTimeout" prompt="SERVICE_OPCON_readTimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="30"/>
+    <contextParameter xmi:id="_aQ5OSOXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_clientId" prompt="SERVICE_OPCON_clientId?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_aQ5OSeXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_sslAlgorithm" prompt="SERVICE_OPCON_sslAlgorithm?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="SSL"/>
+    <contextParameter xmi:id="_aQ5OSuXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_accessToken" prompt="SERVICE_OPCON_accessToken?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_aQ5OS-XEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_sslTrustStore" prompt="SERVICE_OPCON_sslTrustStore?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_aQ5OTOXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_clientSecret" prompt="SERVICE_OPCON_clientSecret?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_aQ5OTeXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_proxyHost" prompt="SERVICE_OPCON_proxyHost?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="127.0.0.1"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_aQ5OTuXEEe6VQ57ZWitQsQ" confirmationNeeded="false" name="PROD">
+    <contextParameter xmi:id="_aQ5OT-XEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_serviceAccountFile" prompt="SERVICE_OPCON_serviceAccountFile?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="D:/00_Production/Scripts/Auth/nd-opcon-6912598d160b.json"/>
+    <contextParameter xmi:id="_aQ5OUOXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_datastorePath" prompt="SERVICE_OPCON_datastorePath?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="C:/Users/OPCON/.credentials/talend-googledrive"/>
+    <contextParameter xmi:id="_aQ5OUeXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_proxyPort" prompt="SERVICE_OPCON_proxyPort?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="8087"/>
+    <contextParameter xmi:id="_aQ5OUuXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_clientSecretFile" prompt="SERVICE_OPCON_clientSecretFile?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_aQ5OU-XEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_sslTrustStorePassword" prompt="SERVICE_OPCON_sslTrustStorePassword?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_aQ5OVOXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_applicationName" prompt="SERVICE_OPCON_applicationName?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="nd-opcon"/>
+    <contextParameter xmi:id="_aQ5OVeXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_readTimeout" prompt="SERVICE_OPCON_readTimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="30"/>
+    <contextParameter xmi:id="_aQ5OVuXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_clientId" prompt="SERVICE_OPCON_clientId?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_aQ5OV-XEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_sslAlgorithm" prompt="SERVICE_OPCON_sslAlgorithm?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="SSL"/>
+    <contextParameter xmi:id="_aQ5OWOXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_accessToken" prompt="SERVICE_OPCON_accessToken?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_aQ5OWeXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_sslTrustStore" prompt="SERVICE_OPCON_sslTrustStore?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_aQ5OWuXEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_clientSecret" prompt="SERVICE_OPCON_clientSecret?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_aQ5OW-XEEe6VQ57ZWitQsQ" comment="" name="SERVICE_OPCON_proxyHost" prompt="SERVICE_OPCON_proxyHost?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="127.0.0.1"/>
+  </talendfile:ContextType>
+</xmi:XMI>
